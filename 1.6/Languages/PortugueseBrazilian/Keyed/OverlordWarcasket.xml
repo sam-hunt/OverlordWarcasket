@@ -172,7 +172,7 @@
   <!-- EN: The pilot takes on none of this work. All other work follows VFE Pirates' warcasket rules. -->
   <OLWC_WorkSummaryNone>O piloto não assume nenhum desses trabalhos. Os demais seguem as regras de carcaça de guerra do VFE Pirates.</OLWC_WorkSummaryNone>
 
-  <!-- Mechanitor command range (Source/1.6/CommandRange/, Source/1.6/Settings/CommandRangeSetting.cs) -->
+  <!-- Mechanitor command range (Source/1.6/Apparel/CommandRange.cs, Source/1.6/Settings/CommandRangeSetting.cs) -->
   <!-- EN: Mechanitor command range -->
   <OLWC_SectionCommandRange>Faixa de comando do mecanizador</OLWC_SectionCommandRange>
   <!-- EN: Normally, a mechanitor's drafted mechs can only be ordered to within {0} cells of the mechanitor. These settings let mechanitors command their mechs from further away. -->

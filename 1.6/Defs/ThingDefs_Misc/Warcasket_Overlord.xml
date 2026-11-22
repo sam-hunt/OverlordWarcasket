@@ -122,7 +122,7 @@
 
     Ancient pilot: AncientPilotExtension, the set on the long-dead mechanitors Biotech leaves
     for the player to find, the one exception to keeping it off generated pawns and flavour
-    only. Source/1.6/AncientPilot/AncientPilot.cs has how the corpse is dressed. enabled is a
+    only. Source/1.6/Quests/AncientPilot.cs has how the corpse is dressed. enabled is a
     mod setting defaulting to the value here; the two chances are def-only, and the setting's
     tooltip quotes them.
     - enabled false: the set appears on no generated pawn unless the player asks for it.

@@ -97,7 +97,7 @@
   <OLWC_WorkSummary>The pilot can take on {0} work. All other work follows VFE Pirates' warcasket rules.</OLWC_WorkSummary>
   <OLWC_WorkSummaryNone>The pilot takes on none of this work. All other work follows VFE Pirates' warcasket rules.</OLWC_WorkSummaryNone>
 
-  <!-- Mechanitor command range (Source/1.6/CommandRange/, Source/1.6/Settings/CommandRangeSetting.cs) -->
+  <!-- Mechanitor command range (Source/1.6/Apparel/CommandRange.cs, Source/1.6/Settings/CommandRangeSetting.cs) -->
   <OLWC_SectionCommandRange>Mechanitor command range</OLWC_SectionCommandRange>
   <OLWC_SectionCommandRangeDesc>Normally, a mechanitor's drafted mechs can only be ordered to within {0} cells of the mechanitor. These settings let mechanitors command their mechs from further away.</OLWC_SectionCommandRangeDesc>
 
@@ -152,7 +152,7 @@
   <OLWC_CerebrexSummary_DyeFrameAndRing>The cerebrex node uses the new art, and dye colors its frame and ring.</OLWC_CerebrexSummary_DyeFrameAndRing>
   <OLWC_CerebrexSummaryRestart>The change will take effect after a restart.</OLWC_CerebrexSummaryRestart>
 
-  <!-- Miscellaneous (Source/1.6/AncientPilot/). The tooltip quotes the two chances on the armor's AncientPilotExtension. -->
+  <!-- Miscellaneous (Source/1.6/Quests/). The tooltip quotes the two chances on the armor's AncientPilotExtension. -->
   <OLWC_SectionMisc>Miscellaneous</OLWC_SectionMisc>
   <OLWC_AncientPilot>Ancient mechanitors wear the overlord warcasket</OLWC_AncientPilot>
   <OLWC_AncientPilotDesc>When enabled, the long-dead mechanitor in a crashed mechanitor ship will wear an overlord warcasket, and so will 30% of those found in ancient mechanitor complexes. When disabled, they will wear their own clothes.\n\nThe warcasket cannot be removed from a corpse.</OLWC_AncientPilotDesc>

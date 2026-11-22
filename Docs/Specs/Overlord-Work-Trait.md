@@ -2,7 +2,7 @@
 
 > Implemented. The code, its def headers and its tests are the tested current state and supersede this spec wherever the two differ.
 
-Status: IMPLEMENTED on the shared `1.6/` tree (`Source/1.6/WorkProfile.cs`,
+Status: IMPLEMENTED on the shared `1.6/` tree (`Source/1.6/Traits/WorkProfile.cs`,
 `1.6/Defs/TraitDefs/WarcasketTrait_Overlord.xml`, `Source/1.6/Settings/WorkSetting.cs`), not yet
 run in game (section 4). The mechanism is the Medic Warcasket repo's
 (`../MedicWarcasket/Docs/Specs/Medic-Work-Trait.md`, sections 2 to 4, verified there against

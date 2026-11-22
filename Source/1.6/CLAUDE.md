@@ -5,6 +5,11 @@ and the rationale for its numbers; this file holds only the rules that cross fil
 comments cover install-path detection, the compile-only VFEP/VEF references (`VFEP_PATH` and
 `VEF_PATH` override the Workshop copy) and the deploy manifest.
 
+- **A folder is named for the kind of thing in it, never for a feature**: the game type its
+  classes extend (`Abilities/`, `Comps/`, `Gizmos/`, `Jobs/`, `PatchOperations/`, `Patches/`)
+  or the part of the game they act on (`Apparel/`, `Quests/`, `Traits/`), with `Utilities/`
+  for code that names no game type. A def extension or a helper sits beside the code that
+  reads it. The root holds `ModInit.cs`, `Startup.cs` and `OLWC_DefOf.cs` alone.
 - **Patch classes live in `Patches/`** under the `.Patches` namespace suffix, to avoid RimWorld
   type-name conflicts. Log with the `[Overlord Warcasket]` prefix.
 - **Patch timing is the load-bearing hazard.** `PatchAll()` runs from the
@@ -43,7 +48,7 @@ comments cover install-path detection, the compile-only VFEP/VEF references (`VF
   use, keyed on `OverlordWarcasketSettings.Generation`, or by the write itself.
 - **The command range is two postfixes and one prefix** (`Patches/MechanitorUtility_InMechanitorCommandRange`,
   `Patches/Pawn_MechanitorTracker_CanControlMechs`, `Patches/Pawn_MechanitorTracker_DrawCommandRadius`)
-  over the rules in `CommandRange/`, which
+  over the rules in `Apparel/CommandRange.cs`, which
   reads the `CommandRangeExtension` off the def: the settings move that extension between the
   helmet and the shoulders and write its scope and radius (`CommandRange.Apply`), so the def
   rule above holds; the two choices no def can express, every mechanitor and off, are the one
@@ -65,7 +70,7 @@ comments cover install-path detection, the compile-only VFEP/VEF references (`VF
   asks the explosion for no display and plays vanilla's itself with that effecter at the
   centre, never writing to Biotech's damage def. The settings write the radius onto its
   children's `scale` and its flecks' `growthRate`, so those flecks serve no other effecter.
-- **The ancient pilot is one rule and two postfixes.** `AncientPilot/AncientPilot.TryDress` puts
+- **The ancient pilot is one rule and two postfixes.** `Quests/AncientPilot.TryDress` puts
   the whole set on a dead mechanitor by the chances on the armor's `AncientPilotExtension`, and
   is called only from the postfixes on the two vanilla methods that make those corpses
   (`Patches/QuestNode_Root_MechanitorShip_RunInt`,

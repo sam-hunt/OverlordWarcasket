@@ -2,7 +2,7 @@
 
 > Implemented. The code, its def headers and its tests are the tested current state and supersede this spec wherever the two differ.
 
-Status: IMPLEMENTED on the shared `1.6/` tree (`Source/1.6/CommandRange/`,
+Status: IMPLEMENTED on the shared `1.6/` tree (`Source/1.6/Apparel/CommandRange.cs`,
 `Source/1.6/Patches/MechanitorUtility_InMechanitorCommandRange.cs`,
 `Source/1.6/Patches/Pawn_MechanitorTracker_DrawCommandRadius.cs`,
 `Source/1.6/Settings/CommandRangeSetting.cs`, the `CommandRangeExtension` entry on

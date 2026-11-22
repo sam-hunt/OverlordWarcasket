@@ -24,7 +24,7 @@
     normalRadius, unset here and so vanilla's, is the range without the set; a mod that moves
     the range for everyone has both written by its compat root
     (1.6/Mods/CombatExtended/Patches/CommandRange.xml). The settings overwrite the entry and
-    may move it to the helmet; Source/1.6/CommandRange/CommandRange.cs has the rules and the
+    may move it to the helmet; Source/1.6/Apparel/CommandRange.cs has the rules and the
     vanilla call paths.
 
     ApparelExtension priority 1, for the reason in the armor's header; Merge still ORs the
