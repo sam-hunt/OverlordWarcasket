@@ -14,7 +14,7 @@ namespace OverlordWarcasket.Patches;
 // each complex.
 //
 // The method is private, so it is bound by name: should it move, this patch stands down with a
-// warning where a failed lookup would stop PatchAll and take every other patch with it.
+// warning where a failed lookup would be an exception in a player's log.
 [HarmonyPatch]
 public static class LayoutWorkerComplex_Mechanitor_TryPlaceDeceasedMechanitor
 {

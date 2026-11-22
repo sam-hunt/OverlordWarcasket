@@ -9,7 +9,7 @@ namespace OverlordWarcasket.Tests;
 // The mech resurrector's reload rule (CompMechResurrector.ChargesWanted): an automatic reload
 // stops at the gauge's target and an ordered one fills the resurrector; and the vanilla members the
 // two reload patches bind to by name, since Harmony resolves a prefix's allowForcedReload parameter
-// against the patched method's own and a miss fails the whole PatchAll at startup.
+// against the patched method's own and a miss fails that patch class at startup.
 public class ResurrectorReloadTests
 {
     // The handle starts at zero: nothing is fetched unasked, however empty the resurrector.

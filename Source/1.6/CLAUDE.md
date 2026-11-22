@@ -12,11 +12,15 @@ comments cover install-path detection, the compile-only VFEP/VEF references (`VF
   reads it. The root holds `ModInit.cs`, `Startup.cs` and `OLWC_DefOf.cs` alone.
 - **Patch classes live in `Patches/`** under the `.Patches` namespace suffix, to avoid RimWorld
   type-name conflicts. Log with the `[Overlord Warcasket]` prefix.
-- **Patch timing is the load-bearing hazard.** `PatchAll()` runs from the
+- **Patch timing is the load-bearing hazard.** The patches are applied from the
   `[StaticConstructorOnStartup]` in `ModInit.cs`, never from the `Mod` subclass constructor: a
   detour on a VFEP method applied before defs load runs that type's static ctor early and breaks
   it for good (the BetterTradersGuild v1.1.0 CWTL incident). `ModInit`'s header has the
   rationale; `Settings/OverlordWarcasketMod.cs` owns settings only.
+- **`ModInit` patches class by class, never through `Harmony.PatchAll`**, which stops at the
+  first class that throws: a failing class costs its own patch and an error in the log, and
+  every other class and `Startup.Run` still run. A new patch needs only its `[HarmonyPatch]`
+  attribute to be picked up.
 - **A prefix that answers in vanilla's place takes `Priority.First` where another mod prefixes
   the same method.** Harmony skips every later bool prefix once one returns false, and a mod
   that patches from its `Mod` constructor (Combat Extended does) sits ahead of ours at equal
