@@ -19,12 +19,12 @@ Rüstung, Schulterpanzer und Helm entstehen in der Kriegssarg-Gießerei. Die Tei
 Die Rüstung trägt einen Mech-Erwecker. Wähle einen deiner gefallenen Mechs als Ziel, und der Pilot überlädt dessen Selbstreparatur und stellt ihn wieder auf die Beine. Schwerere Mechs kosten mehr Ladungen. Der Mech-Erwecker lädt sich mit der Zeit wieder auf und lässt sich im Notfall mit Hightech-Bauteilen nachladen.
 
 [h2]Aktivierte Arbeitstypen[/h2]
-Die Kriegssärge aus VFE Pirates sperren alle anspruchsvollen und geistigen Arbeiten. Der Pilot des Gebieters kann weiterhin schmieden, etwa an Mech-Gestatoren und Subkern-Kodierern oder bei Mech-Reparaturen, und forschen, denn das braucht er zum Hacken. Beides lässt sich in den Mod-Einstellungen anpassen.
+Die Kriegssärge aus VFE Pirates sperren alle komplexen und intellektuellen Arbeiten. Der Pilot des Gebieters kann weiterhin schmieden. Das braucht er für Mech-Gestatoren, Subkern-Kodierer und Mech-Reparaturen. Auch forschen kann er weiterhin, denn das Hacken setzt Forschung voraus. Beides lässt sich in den Mod-Einstellungen anpassen.
 
 [hr][/hr]
 [h1]Mod-Kompatibilität[/h1]
 [list]
-[*]Kann gefahrlos zu bestehenden Spielständen hinzugefügt werden.
+[*]Kann gefahrlos zu bestehenden Speicherständen hinzugefügt werden.
 [*]Kann nicht gefahrlos entfernt werden, solange jemand in das Set eingeschweißt ist.
 [*]Odyssey: Eine optionale Mod-Einstellung gibt dem Cerebrex-Knoten eine neue Grafik und bietet Färbemasken für seinen Kern.
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2723801948]Vanilla Factions Expanded - Pirates[/url]: erforderlich.
@@ -37,14 +37,14 @@ Die Kriegssärge aus VFE Pirates sperren alle anspruchsvollen und geistigen Arbe
 [hr][/hr]
 [h1]FAQ[/h1]
 
-[b]F: Wie bekomme ich es?[/b]
-A: Erforsche die Projekte 'Raumfahrt-Kriegssärge' und 'Mechtech-Ultrastufe' und baue das Set dann wie jedes andere in der Kriegssarg-Gießerei. Jedes Teil kostet Chips von den Mech-Bossen aus Biotech.
+[b]F: Wie bekomme ich das Set?[/b]
+A: Erforsche die Projekte 'Raumfahrt-Kriegssärge' und 'Mechtech-Ultrastufe' und baue das Set dann wie jedes andere in der Kriegssarg-Gießerei. Jedes Teil kostet Chips, die Mech-Bosse aus Biotech fallen lassen.
 
 [b]F: Muss der Pilot ein Mechanitor sein?[/b]
 A: Standardmäßig ja. Über eine Mod-Einstellung kann aber jeder Pilot den Mech-Erwecker nutzen.
 
-[b]F: Wie schlägt sich das Set gegen den Mech Master Warcasket aus Alpha Mechs?[/b]
-A: Der Gebieter ist früher und günstiger im Techbaum zu haben, hat etwas mehr Rüstung, weniger Bandbreite, strengere Einschränkungen bei Arbeitstypen und Arbeitstempo und andere Fähigkeiten. Beide lassen sich gut kombinieren, entweder teilweise gemischt oder nebeneinander auf verschiedenen Piloten.
+[b]F: Wie schneidet das Set im Vergleich zum Mech Master Warcasket aus Alpha Mechs ab?[/b]
+A: Der Gebieter ist früher erforschbar und günstiger, hat etwas mehr Rüstung, aber weniger Bandbreite, strengere Einschränkungen bei Arbeitstypen und Arbeitstempo und andere Fähigkeiten. Beide lassen sich gut kombinieren, entweder teilweise gemischt oder nebeneinander auf verschiedenen Piloten.
 
 [hr][/hr]
 [h1]Links[/h1]

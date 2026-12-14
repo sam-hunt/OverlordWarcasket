@@ -24,8 +24,8 @@ As carcaças de guerra do VFE Pirates bloqueiam todo trabalho especializado e in
 [hr][/hr]
 [h1]Compatibilidade[/h1]
 [list]
-[*]Seguro para adicionar a jogos salvos existentes.
-[*]Não é seguro remover enquanto houver um colono integrado ao conjunto.
+[*]Adicionar a jogos salvos existentes é seguro.
+[*]Remover o mod não é seguro enquanto houver um colono integrado ao conjunto.
 [*]Odyssey: uma configuração opcional do mod muda a textura do nó de cerebrex e oferece máscaras para o núcleo dele.
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2723801948]Vanilla Factions Expanded - Pirates[/url]: obrigatório.
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]Combat Extended[/url]: patch embutido, com valores de armadura, volume e capacidade de carga equivalentes aos dos conjuntos espaciais do VFE Pirates.
@@ -37,7 +37,7 @@ As carcaças de guerra do VFE Pirates bloqueiam todo trabalho especializado e in
 [hr][/hr]
 [h1]Perguntas frequentes[/h1]
 
-[b]P: Como faço para conseguir uma?[/b]
+[b]P: Como consigo o Suserano?[/b]
 R: Pesquise "carcaças de guerra espaciais" e "ultra meca-tecnologia" e depois integre o conjunto na fundição de carcaças de guerra, como qualquer outro. Cada peça custa chips dos líderes mecanoides da Biotech.
 
 [b]P: O piloto precisa ser mecanizador?[/b]

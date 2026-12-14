@@ -37,14 +37,14 @@ Les warcaskets de VFE Pirates interdisent tout travail qualifié ou intellectuel
 [hr][/hr]
 [h1]FAQ[/h1]
 
-[b]Q : Comment l'obtenir ?[/b]
-R : Recherchez « spacer warcaskets » (warcaskets spatiaux) et « mechtech de pointe », puis soudez l'ensemble sur un colon à la fonderie de warcaskets, comme n'importe quel autre. Chaque pièce coûte des puces récupérées sur les boss mécanoïdes de Biotech.
+[b]Q : Comment obtenir l'ensemble ?[/b]
+R : Recherchez « spacer warcaskets » (warcaskets spatiaux) et « mechtech de pointe », puis soudez l'ensemble sur un colon à la fonderie de warcaskets, comme n'importe quel autre ensemble. Chaque pièce coûte des puces récupérées sur les boss mécanoïdes de Biotech.
 
 [b]Q : Le pilote doit-il être un méchanitor ?[/b]
 R : Par défaut, oui. Une option du mod permet toutefois à n'importe quel pilote d'utiliser le résurrecteur.
 
-[b]Q : Que vaut-il face au Mech Master Warcasket d'Alpha Mechs ?[/b]
-R : Le Suzerain arrive plus tôt dans l'arbre technologique et coûte moins cher. Il offre une armure légèrement meilleure, moins de bande passante, plus de restrictions sur les types de tâches et la vitesse de travail, et des capacités différentes. Les deux ensembles devraient bien fonctionner ensemble, pièce par pièce ou côte à côte sur des pilotes différents.
+[b]Q : Que vaut le Suzerain face au Mech Master Warcasket d'Alpha Mechs ?[/b]
+R : Le Suzerain arrive plus tôt dans l'arbre technologique et coûte moins cher. Il offre une armure légèrement meilleure, moins de bande passante, plus de restrictions sur les types de tâches et la vitesse de travail, et des capacités différentes. Les deux ensembles devraient bien fonctionner ensemble, pièce par pièce ou côte à côte.
 
 [hr][/hr]
 [h1]Liens[/h1]

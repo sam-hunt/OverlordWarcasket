@@ -24,8 +24,8 @@ VFE海盗的战棺会禁止所有专业工作和智识工作。霸主型的驾�
 [hr][/hr]
 [h1]模组兼容性[/h1]
 [list]
-[*]可安全添加至现有存档。
-[*]仍有殖民者封在这套战棺里时，不可安全移除。
+[*]可以放心加入现有存档。
+[*]有人仍封在这套战棺里时，不能放心移除本模组。
 [*]奥德赛：可在Mod 设置中选择为主脑节点换上新贴图，并为其核心提供遮罩。
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2723801948]Vanilla Factions Expanded - Pirates[/url]：必需。
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]Combat Extended[/url]：内置补丁，护甲值、体积和体积携带能力均与VFE海盗的太空时代套装相当。
