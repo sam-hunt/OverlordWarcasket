@@ -27,7 +27,7 @@ and bring fallen ones back.
 Armor, shoulder pads and helmet, welded at the warcasket foundry. Mix and match the pieces with
 VFE Pirates' and Alpha Mechs' own sets as you please.
 
-- **Armor:** Grants resurrect mech, adds bandwidth, and leaves the pilot able to smith, research
+- **Torso:** Grants resurrect mech, adds bandwidth, and leaves the pilot able to smith, research
   and hack
 - **Shoulders:** Command relays that let the pilot order drafted mechs anywhere on the map, with
   one more control group and faster hacking

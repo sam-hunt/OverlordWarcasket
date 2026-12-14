@@ -10,7 +10,7 @@ The Overlord is a 10th-generation mechanitor warcasket, built to lead mechs from
 [h2]The Set[/h2]
 Armor, shoulder pads and helmet, welded at the warcasket foundry. Mix and match the pieces with VFE Pirates' (or Alpha Mechs!) own sets as you please.
 [list]
-[*][b]Armor:[/b] Grants resurrect mech, adds bandwidth, and leaves the pilot able to smith, research and hack
+[*][b]Torso:[/b] Grants resurrect mech, adds bandwidth, and leaves the pilot able to smith, research and hack
 [*][b]Shoulders:[/b] Command relays that let the pilot order drafted mechs anywhere on the map, with one more control group and faster hacking
 [*][b]Helmet:[/b] Signal enhancers that add more bandwidth, at some cost to the pilot's aim
 [/list]
