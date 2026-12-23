@@ -23,7 +23,7 @@ the Shipcracker glossary first and prefer its renderings.
 | pauldrons / shoulders / shoulder pads | Schulterpanzer | Ordinary German armor term; "Schultern" alone reads as the body part. |
 | warcasket shell | Kriegssarg-Hülle | Per the compound rule. |
 | warcasket foundry (coined) | Kriegssarg-Gießerei | foundry = Gießerei per Core `FoundryApprentice76.title` = Gießereilehrling. |
-| entomb (coined) | einsargen | Real German verb (to put into a coffin), derived directly from Kriegssarg. The Workshop page's "weld" stays einschweißen, as in English. |
+| entomb (coined) | einsargen | Real German verb (to put into a coffin), derived directly from Kriegssarg. |
 | spacer warcaskets (VFEP research, cited in prose) | 'Raumfahrt-Kriegssärge' | Core `TechLevel_Spacer` = Raumfahrt; single-quoted as a cited label per the language file. Render `specialised warcaskets` in the same shape. |
 | VFEP set names (coined) | Belagerungsbrecher (siegebreaker), Rohling (brute), Wächter (guardian), Kontrolleur (controller), Sarkophag (sarcophagus), Luft-Kriegssarg (aerial) | Plain renderings, pending native review there. |
 | spacer-tech | aus der Raumfahrttechnik | Core `Plasteel.description` / `Synthread.description` render "spacer-tech" exactly so. |
@@ -37,7 +37,7 @@ the Shipcracker glossary first and prefer its renderings.
 | Off / On / default (settings) | Aus / an / Standard | Core Keyed `Off`, `On`, `Default`; "When enabled/disabled" = Wenn aktiviert / Wenn deaktiviert after Core `CommandAllowCutDesc`. |
 | cooldown / cells | Abklingzeit / Zellen | Core Keyed `CooldownTime`, `MapSizeDesc`. |
 | Odyssey (DLC) | Odyssey | Core `ExpansionDef` `Odyssey.label` keeps the English name. |
-| Workshop title | `<Set>`-Kriegssarg, byte-identical to the body label | Contains Kriegssarg. Also the `OLWC_SettingsCategory` value (title coupling). |
+| Mod name (`OLWC_SettingsCategory`) | `<Set>`-Kriegssarg, byte-identical to the body label | Contains Kriegssarg. |
 
 ## Charge nouns
 
@@ -58,7 +58,7 @@ is the worked example for this language.
 | English | German | Grounding or reason |
 |---|---|---|
 | overlord (set name) | Gebieter (m.); labels Gebieter-Kriegssarg, Gebieter-Kriegssarg-Schulterpanzer, Gebieter-Kriegssarg-Helm | **Coined.** Translated like the sibling set names (Sanitäter, Schiffsknacker, Kontrolleur). Rejected: Oberherr (archaic), Overlord (the family translates set names; Biotech's Mechlord keeps its loan but is not a set name). |
-| Workshop title / `OLWC_SettingsCategory` | Gebieter-Kriegssarg | Glossary title row; equals the armor label. |
+| Mod name / `OLWC_SettingsCategory` | Gebieter-Kriegssarg | Equals the armor label. |
 | pilot | Pilot | Inherited family row. |
 | mechanitor | Mechanitor, pl. Mechanitoren | Biotech `PawnKindDef Mechanitor`, `ConceptDef Mechanitors`. |
 | mechlink | Mechlink | Biotech `Mechlink.label`. |
@@ -81,7 +81,7 @@ is the worked example for this language.
 | corpse | Leiche | Core `Corpses.label`. |
 | apocriton | Apokrit | Biotech `Mech_Apocriton.label`. |
 | cerebrex node / dye | Cerebrex-Knoten / Farbstoff | Odyssey `Apparel_CerebrexNode.label`, Core `Dye.label`. |
-| art (texture option) | Grafik | Family Workshop "Grafik von"; **coined** for the settings. |
+| art (texture option) | Grafik | **Coined** for the settings. |
 | vanilla (range suffix) | Vanilla | Loan as German players use it. |
 | mech stun pulse / pulse | Mechbetäubungsimpuls / Impuls (sendet einen Impuls aus) | **Coined** as a closed compound after Biotech's Mechsignalimpuls (`BurnoutMechlinkBooster.description`) and Mechbandschockwelle; stun per Biotech Keyed `MechStunPulseWarning` "Betäubt nahe Mechs bei Tod". |
 | stun | betäuben | Biotech Keyed `MechStunPulseWarning`, Core `Stun.label` Betäubung. |
