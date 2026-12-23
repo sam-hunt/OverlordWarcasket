@@ -356,7 +356,7 @@ public class OverlordWarcasketSettings : ModSettings
     // once it outgrows the window's height, sized from the previous frame's listing height; the
     // scrollbar only takes its width once it is needed. maxOneColumn keeps the listing growing
     // downward. While the defs were not found there is nothing to tune, so the page says so
-    // instead of drawing rows around the -1 the defaults never got.
+    // instead of drawing rows around defaults that were never read.
     public void DoWindowContents(Rect inRect)
     {
         if (!defaultsLoaded)
