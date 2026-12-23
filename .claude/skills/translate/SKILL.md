@@ -1,7 +1,7 @@
 ---
 name: translate
 description: Generate, update, or audit mod localization (DefInjected plus one Keyed file) for a target language, grounded in Vanilla Factions Expanded - Pirates warcasket terminology plus vanilla Core, Biotech and Odyssey apparel and mechanitor terminology for Overlord Warcasket's single warcasket set. Use when asked to add a language, update translations, or check translation freshness.
-argument-hint: "[language, e.g. French | update | check]"
+argument-hint: "[language, e.g. German | update | check]"
 ---
 
 # Translate
@@ -89,8 +89,8 @@ notes for the shim or flow edit this repo owes before continuing.
     with `{0}` the corpse window or `OLWC_SummaryNoWindow`. `OLWC_SummaryCost`
     must keep `{0_indefinite}` (the checker compares it literally); the weight
     class label arrives uninflected, so a language that declines adjectives
-    builds the fragment to need no agreement or rewrites it with `{replace:}`.
-    The suffix keys (`OLWC_DefaultSuffix`,
+    builds the fragment to need no agreement or rewrites it with `{replace:}`,
+    as German does. The suffix keys (`OLWC_DefaultSuffix`,
     `OLWC_RequiresRestartSuffix`, `OLWC_CommandRangeVanillaSuffix`,
     `OLWC_CommandRangeCombatExtendedSuffix`) keep their leading space where
     the language writes one.

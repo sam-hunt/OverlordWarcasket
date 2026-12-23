@@ -23,6 +23,7 @@ review lands.
 | Simplified Chinese   | Machine-assisted | -         |
 | Russian              | Machine-assisted | -         |
 | Korean               | Machine-assisted | -         |
+| German               | Machine-assisted | -         |
 | Spanish              | Machine-assisted | -         |
 | French               | Machine-assisted | -         |
 | Brazilian Portuguese | Machine-assisted | -         |
