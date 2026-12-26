@@ -23,8 +23,8 @@ namespace OverlordWarcasket;
 // with them. PatchAll is this same loop over the assembly's types without the catch. Only
 // attributed types are handed to the class processor: it takes a static method named Prepare,
 // Prefix, Postfix and the like for a patch method on any type it is given, and the game's own
-// Harmony builds filter the same way (2.4 on RimWorld 1.6, 3.0 on 1.7; the 2.3 this compiles
-// against does not). A failure costs the one class its patch and an error in the log.
+// Harmony builds filter the same way (2.4 on RimWorld 1.6, 3.0 on 1.7). A failure costs the
+// one class its patch and an error in the log.
 [StaticConstructorOnStartup]
 public static class ModInit
 {
