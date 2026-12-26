@@ -56,44 +56,44 @@
 
   <!-- EN: Charge capacity -->
   <OLWC_Charges>チャージ容量</OLWC_Charges>
-  <!-- EN: The number of resurrection charges the armor holds when full. Default: {0}. -->
-  <OLWC_ChargesDesc>満タン時にアーマーに蓄えられる復活用チャージの数です.デフォルト: {0}.</OLWC_ChargesDesc>
+  <!-- EN: The number of resurrection charges the armor holds when full. -->
+  <OLWC_ChargesDesc>満タン時にアーマーに蓄えられる復活用チャージの数です.</OLWC_ChargesDesc>
 
   <!-- EN: Charges recharged per day -->
   <OLWC_ChargesPerDay>1日あたりの再チャージ数</OLWC_ChargesPerDay>
-  <!-- EN: The number of charges the armor recharges on its own each day. At 0, it will only gain charges by reloading. Default: {0}. -->
-  <OLWC_ChargesPerDayDesc>アーマーが1日に自動で回復するチャージの数です.0にすると,充填でしかチャージが増えなくなります.デフォルト: {0}.</OLWC_ChargesPerDayDesc>
+  <!-- EN: The number of charges the armor recharges on its own each day. At 0, it will only gain charges by reloading. -->
+  <OLWC_ChargesPerDayDesc>アーマーが1日に自動で回復するチャージの数です.0にすると,充填でしかチャージが増えなくなります.</OLWC_ChargesPerDayDesc>
 
   <!-- EN: Reload cost per charge -->
   <OLWC_ReloadCost>チャージ1回分の充填コスト</OLWC_ReloadCost>
-  <!-- EN: The number of {1} it takes to reload one charge. Default: {0}. -->
-  <OLWC_ReloadCostDesc>チャージ1回分の充填に必要な{1}の数です.デフォルト: {0}.</OLWC_ReloadCostDesc>
+  <!-- EN: The number of {1} it takes to reload one charge. -->
+  <OLWC_ReloadCostDesc>チャージ1回分の充填に必要な{1}の数です.</OLWC_ReloadCostDesc>
 
   <!-- EN: Maximum corpse age -->
   <OLWC_CorpseAge>死骸の最大経過時間</OLWC_CorpseAge>
-  <!-- EN: How long after a mech's death it can still be resurrected, in game time. At the highest setting, there will be no limit. Default: {0}. -->
-  <OLWC_CorpseAgeDesc>メカが死亡してから,ゲーム内時間でこの期間が過ぎるまでは復活させられます.最大値にすると,制限がなくなります.デフォルト: {0}.</OLWC_CorpseAgeDesc>
+  <!-- EN: How long after a mech's death it can still be resurrected, in game time. At the highest setting, there will be no limit. -->
+  <OLWC_CorpseAgeDesc>メカが死亡してから,ゲーム内時間でこの期間が過ぎるまでは復活させられます.最大値にすると,制限がなくなります.</OLWC_CorpseAgeDesc>
   <!-- EN: Unlimited -->
   <OLWC_Unlimited>無制限</OLWC_Unlimited>
 
   <!-- EN: Casting time -->
   <OLWC_CastTime>詠唱時間</OLWC_CastTime>
-  <!-- EN: How long the pilot takes to start a resurrection. Default: {0}. -->
-  <OLWC_CastTimeDesc>パイロットが復活を始めるまでにかかる時間です.デフォルト: {0}.</OLWC_CastTimeDesc>
+  <!-- EN: How long the pilot takes to start a resurrection. -->
+  <OLWC_CastTimeDesc>パイロットが復活を始めるまでにかかる時間です.</OLWC_CastTimeDesc>
 
   <!-- EN: Cooldown -->
   <OLWC_Cooldown>クールダウン</OLWC_Cooldown>
-  <!-- EN: The time the pilot must wait after a resurrection before starting another. Default: {0}. -->
-  <OLWC_CooldownDesc>復活させた後,パイロットが次の復活を始められるようになるまでの待ち時間です.デフォルト: {0}.</OLWC_CooldownDesc>
+  <!-- EN: The time the pilot must wait after a resurrection before starting another. -->
+  <OLWC_CooldownDesc>復活させた後,パイロットが次の復活を始められるようになるまでの待ち時間です.</OLWC_CooldownDesc>
   <!-- EN: Range -->
   <OLWC_Range>射程</OLWC_Range>
-  <!-- EN: How close the pilot must be to the mech to start a resurrection, in cells. Line of sight is required. At the highest setting, the pilot can resurrect a mech anywhere on the map. Default: {0}. -->
-  <OLWC_RangeDesc>パイロットが復活を始められるメカまでの最大距離で,単位はタイルです.視線が通ることが必要です.最大値にすると,マップ上のどこにいるメカでも復活させられます.デフォルト: {0}.</OLWC_RangeDesc>
+  <!-- EN: How close the pilot must be to the mech to start a resurrection, in cells. Line of sight is required. At the highest setting, the pilot can resurrect a mech anywhere on the map. -->
+  <OLWC_RangeDesc>パイロットが復活を始められるメカまでの最大距離で,単位はタイルです.視線が通ることが必要です.最大値にすると,マップ上のどこにいるメカでも復活させられます.</OLWC_RangeDesc>
 
   <!-- EN: Spark frequency -->
   <OLWC_SparkFrequency>火花の頻度</OLWC_SparkFrequency>
-  <!-- EN: How often your pilots' armor crackles with red sparks, where 100% is as often as an apocriton. At 0%, the armor will not spark at all. Default: {0}. -->
-  <OLWC_SparkFrequencyDesc>パイロットのアーマーから赤い火花が散る頻度です.100%でアポクリトンと同じ頻度になり,0%にすると火花は散りません.デフォルト: {0}.</OLWC_SparkFrequencyDesc>
+  <!-- EN: How often your pilots' armor crackles with red sparks, where 100% is as often as an apocriton. At 0%, the armor will not spark at all. -->
+  <OLWC_SparkFrequencyDesc>パイロットのアーマーから赤い火花が散る頻度です.100%でアポクリトンと同じ頻度になり,0%にすると火花は散りません.</OLWC_SparkFrequencyDesc>
 
   <!-- EN: Require a mechlink -->
   <OLWC_RequireMechlink>メカリンクを必須にする</OLWC_RequireMechlink>
@@ -143,8 +143,8 @@
 
   <!-- EN: Pulse radius -->
   <OLWC_StunPulseRadius>パルスの半径</OLWC_StunPulseRadius>
-  <!-- EN: How far the pulse reaches from the pilot, in cells. Walls will block it. Default: {0}. -->
-  <OLWC_StunPulseRadiusDesc>パイロットを中心にパルスが届く距離で,単位はタイルです.壁に遮られます.デフォルト: {0}.</OLWC_StunPulseRadiusDesc>
+  <!-- EN: How far the pulse reaches from the pilot, in cells. Walls will block it. -->
+  <OLWC_StunPulseRadiusDesc>パイロットを中心にパルスが届く距離で,単位はタイルです.壁に遮られます.</OLWC_StunPulseRadiusDesc>
 
   <!-- EN: When the pilot dies, the armor stuns every mech within {0} cells for {1}, including your own. -->
   <OLWC_StunPulseSummary_Death>パイロットが死亡すると,アーマーはコロニーのメカも含め,{0}タイル以内のすべてのメカを{1}麻痺させます.</OLWC_StunPulseSummary_Death>
@@ -238,8 +238,8 @@
   <OLWC_SectionCerebrex>セレブレックスノード</OLWC_SectionCerebrex>
   <!-- EN: Cerebrex node art -->
   <OLWC_CerebrexArt>セレブレックスノードの外観</OLWC_CerebrexArt>
-  <!-- EN: The art used for Odyssey's cerebrex node. The new art is higher resolution, and you can choose how much of it a dye will color. Default: {0}. -->
-  <OLWC_CerebrexArtDesc>Odysseyのセレブレックスノードに使う外観です.新しい外観は解像度が高く,染料で色が付く範囲を選べます.デフォルト: {0}.</OLWC_CerebrexArtDesc>
+  <!-- EN: The art used for Odyssey's cerebrex node. The new art is higher resolution, and you can choose how much of it a dye will color. -->
+  <OLWC_CerebrexArtDesc>Odysseyのセレブレックスノードに使う外観です.新しい外観は解像度が高く,染料で色が付く範囲を選べます.</OLWC_CerebrexArtDesc>
   <!-- EN: Odyssey's art -->
   <OLWC_CerebrexArt_Odyssey>Odysseyの外観</OLWC_CerebrexArt_Odyssey>
   <!-- EN: The cerebrex node will keep Odyssey's own art. -->

@@ -56,44 +56,44 @@
 
   <!-- EN: Charge capacity -->
   <OLWC_Charges>Anzahl Ladungen</OLWC_Charges>
-  <!-- EN: The number of resurrection charges the armor holds when full. Default: {0}. -->
-  <OLWC_ChargesDesc>Wie viele Ladungen die Rüstung höchstens fasst. Standard: {0}.</OLWC_ChargesDesc>
+  <!-- EN: The number of resurrection charges the armor holds when full. -->
+  <OLWC_ChargesDesc>Wie viele Ladungen die Rüstung höchstens fasst.</OLWC_ChargesDesc>
 
   <!-- EN: Charges recharged per day -->
   <OLWC_ChargesPerDay>Ladungen pro Tag</OLWC_ChargesPerDay>
-  <!-- EN: The number of charges the armor recharges on its own each day. At 0, it will only gain charges by reloading. Default: {0}. -->
-  <OLWC_ChargesPerDayDesc>Wie viele Ladungen die Rüstung jeden Tag von selbst wieder auflädt. Bei 0 kommen Ladungen nur durch Nachladen hinzu. Standard: {0}.</OLWC_ChargesPerDayDesc>
+  <!-- EN: The number of charges the armor recharges on its own each day. At 0, it will only gain charges by reloading. -->
+  <OLWC_ChargesPerDayDesc>Wie viele Ladungen die Rüstung jeden Tag von selbst wieder auflädt. Bei 0 kommen Ladungen nur durch Nachladen hinzu.</OLWC_ChargesPerDayDesc>
 
   <!-- EN: Reload cost per charge -->
   <OLWC_ReloadCost>Nachladekosten pro Ladung</OLWC_ReloadCost>
-  <!-- EN: The number of {1} it takes to reload one charge. Default: {0}. -->
-  <OLWC_ReloadCostDesc>Wie viele {1} das Nachladen einer Ladung kostet. Standard: {0}.</OLWC_ReloadCostDesc>
+  <!-- EN: The number of {1} it takes to reload one charge. -->
+  <OLWC_ReloadCostDesc>Wie viele {1} das Nachladen einer Ladung kostet.</OLWC_ReloadCostDesc>
 
   <!-- EN: Maximum corpse age -->
   <OLWC_CorpseAge>Höchstalter der Leiche</OLWC_CorpseAge>
-  <!-- EN: How long after a mech's death it can still be resurrected, in game time. At the highest setting, there will be no limit. Default: {0}. -->
-  <OLWC_CorpseAgeDesc>Wie lange ein Mech nach seinem Tod noch erweckt werden kann, gemessen in Spielzeit. Bei der höchsten Einstellung gibt es keine Grenze. Standard: {0}.</OLWC_CorpseAgeDesc>
+  <!-- EN: How long after a mech's death it can still be resurrected, in game time. At the highest setting, there will be no limit. -->
+  <OLWC_CorpseAgeDesc>Wie lange ein Mech nach seinem Tod noch erweckt werden kann, gemessen in Spielzeit. Bei der höchsten Einstellung gibt es keine Grenze.</OLWC_CorpseAgeDesc>
   <!-- EN: Unlimited -->
   <OLWC_Unlimited>Unbegrenzt</OLWC_Unlimited>
 
   <!-- EN: Casting time -->
   <OLWC_CastTime>Wirkzeit</OLWC_CastTime>
-  <!-- EN: How long the pilot takes to start a resurrection. Default: {0}. -->
-  <OLWC_CastTimeDesc>Wie lange der Pilot braucht, um eine Erweckung einzuleiten. Standard: {0}.</OLWC_CastTimeDesc>
+  <!-- EN: How long the pilot takes to start a resurrection. -->
+  <OLWC_CastTimeDesc>Wie lange der Pilot braucht, um eine Erweckung einzuleiten.</OLWC_CastTimeDesc>
 
   <!-- EN: Cooldown -->
   <OLWC_Cooldown>Abklingzeit</OLWC_Cooldown>
-  <!-- EN: The time the pilot must wait after a resurrection before starting another. Default: {0}. -->
-  <OLWC_CooldownDesc>Wie lange der Pilot nach einer Erweckung warten muss, bevor er die nächste beginnen kann. Standard: {0}.</OLWC_CooldownDesc>
+  <!-- EN: The time the pilot must wait after a resurrection before starting another. -->
+  <OLWC_CooldownDesc>Wie lange der Pilot nach einer Erweckung warten muss, bevor er die nächste beginnen kann.</OLWC_CooldownDesc>
   <!-- EN: Range -->
   <OLWC_Range>Reichweite</OLWC_Range>
-  <!-- EN: How close the pilot must be to the mech to start a resurrection, in cells. Line of sight is required. At the highest setting, the pilot can resurrect a mech anywhere on the map. Default: {0}. -->
-  <OLWC_RangeDesc>Wie nah der Pilot am Mech sein muss, um eine Erweckung einzuleiten, gemessen in Zellen. Dabei ist freie Sicht erforderlich. Bei der höchsten Einstellung kann der Pilot einen Mech überall auf der Karte erwecken. Standard: {0}.</OLWC_RangeDesc>
+  <!-- EN: How close the pilot must be to the mech to start a resurrection, in cells. Line of sight is required. At the highest setting, the pilot can resurrect a mech anywhere on the map. -->
+  <OLWC_RangeDesc>Wie nah der Pilot am Mech sein muss, um eine Erweckung einzuleiten, gemessen in Zellen. Dabei ist freie Sicht erforderlich. Bei der höchsten Einstellung kann der Pilot einen Mech überall auf der Karte erwecken.</OLWC_RangeDesc>
 
   <!-- EN: Spark frequency -->
   <OLWC_SparkFrequency>Funkenhäufigkeit</OLWC_SparkFrequency>
-  <!-- EN: How often your pilots' armor crackles with red sparks, where 100% is as often as an apocriton. At 0%, the armor will not spark at all. Default: {0}. -->
-  <OLWC_SparkFrequencyDesc>Wie oft die Rüstung deiner Piloten rote Funken sprüht. Bei 100% sprüht sie so oft wie ein Apokrit, bei 0% gar nicht. Standard: {0}.</OLWC_SparkFrequencyDesc>
+  <!-- EN: How often your pilots' armor crackles with red sparks, where 100% is as often as an apocriton. At 0%, the armor will not spark at all. -->
+  <OLWC_SparkFrequencyDesc>Wie oft die Rüstung deiner Piloten rote Funken sprüht. Bei 100% sprüht sie so oft wie ein Apokrit, bei 0% gar nicht.</OLWC_SparkFrequencyDesc>
 
   <!-- EN: Require a mechlink -->
   <OLWC_RequireMechlink>Mechlink erforderlich</OLWC_RequireMechlink>
@@ -143,8 +143,8 @@
 
   <!-- EN: Pulse radius -->
   <OLWC_StunPulseRadius>Impulsradius</OLWC_StunPulseRadius>
-  <!-- EN: How far the pulse reaches from the pilot, in cells. Walls will block it. Default: {0}. -->
-  <OLWC_StunPulseRadiusDesc>Wie weit der Impuls vom Piloten aus reicht, gemessen in Zellen. Wände halten ihn auf. Standard: {0}.</OLWC_StunPulseRadiusDesc>
+  <!-- EN: How far the pulse reaches from the pilot, in cells. Walls will block it. -->
+  <OLWC_StunPulseRadiusDesc>Wie weit der Impuls vom Piloten aus reicht, gemessen in Zellen. Wände halten ihn auf.</OLWC_StunPulseRadiusDesc>
 
   <!-- EN: When the pilot dies, the armor stuns every mech within {0} cells for {1}, including your own. -->
   <OLWC_StunPulseSummary_Death>Stirbt der Pilot, betäubt die Rüstung {1} lang alle Mechs im Umkreis von {0} Zellen, auch deine eigenen.</OLWC_StunPulseSummary_Death>
@@ -238,8 +238,8 @@
   <OLWC_SectionCerebrex>Cerebrex-Knoten</OLWC_SectionCerebrex>
   <!-- EN: Cerebrex node art -->
   <OLWC_CerebrexArt>Grafik des Cerebrex-Knotens</OLWC_CerebrexArt>
-  <!-- EN: The art used for Odyssey's cerebrex node. The new art is higher resolution, and you can choose how much of it a dye will color. Default: {0}. -->
-  <OLWC_CerebrexArtDesc>Die Grafik für den Cerebrex-Knoten aus Odyssey. Die neue Grafik hat eine höhere Auflösung, und du kannst wählen, wie viel davon ein Farbstoff einfärbt. Standard: {0}.</OLWC_CerebrexArtDesc>
+  <!-- EN: The art used for Odyssey's cerebrex node. The new art is higher resolution, and you can choose how much of it a dye will color. -->
+  <OLWC_CerebrexArtDesc>Die Grafik für den Cerebrex-Knoten aus Odyssey. Die neue Grafik hat eine höhere Auflösung, und du kannst wählen, wie viel davon ein Farbstoff einfärbt.</OLWC_CerebrexArtDesc>
   <!-- EN: Odyssey's art -->
   <OLWC_CerebrexArt_Odyssey>Grafik aus Odyssey</OLWC_CerebrexArt_Odyssey>
   <!-- EN: The cerebrex node will keep Odyssey's own art. -->

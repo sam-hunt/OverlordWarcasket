@@ -56,44 +56,44 @@
 
   <!-- EN: Charge capacity -->
   <OLWC_Charges>충전 용량</OLWC_Charges>
-  <!-- EN: The number of resurrection charges the armor holds when full. Default: {0}. -->
-  <OLWC_ChargesDesc>갑옷을 가득 채웠을 때 들어가는 소생 충전의 수입니다. 기본값: {0}.</OLWC_ChargesDesc>
+  <!-- EN: The number of resurrection charges the armor holds when full. -->
+  <OLWC_ChargesDesc>갑옷을 가득 채웠을 때 들어가는 소생 충전의 수입니다.</OLWC_ChargesDesc>
 
   <!-- EN: Charges recharged per day -->
   <OLWC_ChargesPerDay>하루 재충전량</OLWC_ChargesPerDay>
-  <!-- EN: The number of charges the armor recharges on its own each day. At 0, it will only gain charges by reloading. Default: {0}. -->
-  <OLWC_ChargesPerDayDesc>갑옷에 하루마다 저절로 다시 채워지는 충전 수입니다. 0으로 설정하면 재장전으로만 충전을 얻습니다. 기본값: {0}.</OLWC_ChargesPerDayDesc>
+  <!-- EN: The number of charges the armor recharges on its own each day. At 0, it will only gain charges by reloading. -->
+  <OLWC_ChargesPerDayDesc>갑옷에 하루마다 저절로 다시 채워지는 충전 수입니다. 0으로 설정하면 재장전으로만 충전을 얻습니다.</OLWC_ChargesPerDayDesc>
 
   <!-- EN: Reload cost per charge -->
   <OLWC_ReloadCost>충전당 재장전 비용</OLWC_ReloadCost>
-  <!-- EN: The number of {1} it takes to reload one charge. Default: {0}. -->
-  <OLWC_ReloadCostDesc>충전 하나를 재장전하는 데 필요한 {1} 개수입니다. 기본값: {0}.</OLWC_ReloadCostDesc>
+  <!-- EN: The number of {1} it takes to reload one charge. -->
+  <OLWC_ReloadCostDesc>충전 하나를 재장전하는 데 필요한 {1} 개수입니다.</OLWC_ReloadCostDesc>
 
   <!-- EN: Maximum corpse age -->
   <OLWC_CorpseAge>시체 최대 경과 시간</OLWC_CorpseAge>
-  <!-- EN: How long after a mech's death it can still be resurrected, in game time. At the highest setting, there will be no limit. Default: {0}. -->
-  <OLWC_CorpseAgeDesc>메카노이드가 파괴된 뒤에도 소생시킬 수 있는 게임 내 시간입니다. 최댓값으로 설정하면 제한이 없습니다. 기본값: {0}.</OLWC_CorpseAgeDesc>
+  <!-- EN: How long after a mech's death it can still be resurrected, in game time. At the highest setting, there will be no limit. -->
+  <OLWC_CorpseAgeDesc>메카노이드가 파괴된 뒤에도 소생시킬 수 있는 게임 내 시간입니다. 최댓값으로 설정하면 제한이 없습니다.</OLWC_CorpseAgeDesc>
   <!-- EN: Unlimited -->
   <OLWC_Unlimited>제한 없음</OLWC_Unlimited>
 
   <!-- EN: Casting time -->
   <OLWC_CastTime>시전 시간</OLWC_CastTime>
-  <!-- EN: How long the pilot takes to start a resurrection. Default: {0}. -->
-  <OLWC_CastTimeDesc>조종사가 소생을 시작하기까지 걸리는 시간입니다. 기본값: {0}.</OLWC_CastTimeDesc>
+  <!-- EN: How long the pilot takes to start a resurrection. -->
+  <OLWC_CastTimeDesc>조종사가 소생을 시작하기까지 걸리는 시간입니다.</OLWC_CastTimeDesc>
 
   <!-- EN: Cooldown -->
   <OLWC_Cooldown>재사용 대기</OLWC_Cooldown>
-  <!-- EN: The time the pilot must wait after a resurrection before starting another. Default: {0}. -->
-  <OLWC_CooldownDesc>조종사가 소생시킨 뒤 다시 소생을 시작하기까지 기다려야 하는 시간입니다. 기본값: {0}.</OLWC_CooldownDesc>
+  <!-- EN: The time the pilot must wait after a resurrection before starting another. -->
+  <OLWC_CooldownDesc>조종사가 소생시킨 뒤 다시 소생을 시작하기까지 기다려야 하는 시간입니다.</OLWC_CooldownDesc>
   <!-- EN: Range -->
   <OLWC_Range>사거리</OLWC_Range>
-  <!-- EN: How close the pilot must be to the mech to start a resurrection, in cells. Line of sight is required. At the highest setting, the pilot can resurrect a mech anywhere on the map. Default: {0}. -->
-  <OLWC_RangeDesc>조종사가 소생을 시작하려면 메카노이드가 이 거리 안에 있어야 하며, 단위는 칸입니다. 시야가 확보되어야 합니다. 최댓값으로 설정하면 지도 어디에 있는 메카노이드든 소생시킬 수 있습니다. 기본값: {0}.</OLWC_RangeDesc>
+  <!-- EN: How close the pilot must be to the mech to start a resurrection, in cells. Line of sight is required. At the highest setting, the pilot can resurrect a mech anywhere on the map. -->
+  <OLWC_RangeDesc>조종사가 소생을 시작하려면 메카노이드가 이 거리 안에 있어야 하며, 단위는 칸입니다. 시야가 확보되어야 합니다. 최댓값으로 설정하면 지도 어디에 있는 메카노이드든 소생시킬 수 있습니다.</OLWC_RangeDesc>
 
   <!-- EN: Spark frequency -->
   <OLWC_SparkFrequency>불꽃 빈도</OLWC_SparkFrequency>
-  <!-- EN: How often your pilots' armor crackles with red sparks, where 100% is as often as an apocriton. At 0%, the armor will not spark at all. Default: {0}. -->
-  <OLWC_SparkFrequencyDesc>조종사의 갑옷에서 붉은 불꽃이 튀는 빈도입니다. 100%는 아포크리톤과 같은 빈도이며, 0%로 설정하면 불꽃이 전혀 튀지 않습니다. 기본값: {0}.</OLWC_SparkFrequencyDesc>
+  <!-- EN: How often your pilots' armor crackles with red sparks, where 100% is as often as an apocriton. At 0%, the armor will not spark at all. -->
+  <OLWC_SparkFrequencyDesc>조종사의 갑옷에서 붉은 불꽃이 튀는 빈도입니다. 100%는 아포크리톤과 같은 빈도이며, 0%로 설정하면 불꽃이 전혀 튀지 않습니다.</OLWC_SparkFrequencyDesc>
 
   <!-- EN: Require a mechlink -->
   <OLWC_RequireMechlink>메크링크 필요</OLWC_RequireMechlink>
@@ -143,8 +143,8 @@
 
   <!-- EN: Pulse radius -->
   <OLWC_StunPulseRadius>파동 범위</OLWC_StunPulseRadius>
-  <!-- EN: How far the pulse reaches from the pilot, in cells. Walls will block it. Default: {0}. -->
-  <OLWC_StunPulseRadiusDesc>조종사를 중심으로 파동이 닿는 거리를 칸 단위로 나타냅니다. 파동은 벽에 막힙니다. 기본값: {0}.</OLWC_StunPulseRadiusDesc>
+  <!-- EN: How far the pulse reaches from the pilot, in cells. Walls will block it. -->
+  <OLWC_StunPulseRadiusDesc>조종사를 중심으로 파동이 닿는 거리를 칸 단위로 나타냅니다. 파동은 벽에 막힙니다.</OLWC_StunPulseRadiusDesc>
 
   <!-- EN: When the pilot dies, the armor stuns every mech within {0} cells for {1}, including your own. -->
   <OLWC_StunPulseSummary_Death>조종사가 사망하면 갑옷이 내 메카노이드를 포함해 {0}칸 이내의 모든 메카노이드를 {1} 동안 기절시킵니다.</OLWC_StunPulseSummary_Death>
@@ -238,8 +238,8 @@
   <OLWC_SectionCerebrex>세레브렉스 노드</OLWC_SectionCerebrex>
   <!-- EN: Cerebrex node art -->
   <OLWC_CerebrexArt>세레브렉스 노드 외형</OLWC_CerebrexArt>
-  <!-- EN: The art used for Odyssey's cerebrex node. The new art is higher resolution, and you can choose how much of it a dye will color. Default: {0}. -->
-  <OLWC_CerebrexArtDesc>오디세이의 세레브렉스 노드에 쓰는 외형입니다. 새 외형은 해상도가 더 높고, 염료로 칠할 범위를 고를 수 있습니다. 기본값: {0}.</OLWC_CerebrexArtDesc>
+  <!-- EN: The art used for Odyssey's cerebrex node. The new art is higher resolution, and you can choose how much of it a dye will color. -->
+  <OLWC_CerebrexArtDesc>오디세이의 세레브렉스 노드에 쓰는 외형입니다. 새 외형은 해상도가 더 높고, 염료로 칠할 범위를 고를 수 있습니다.</OLWC_CerebrexArtDesc>
   <!-- EN: Odyssey's art -->
   <OLWC_CerebrexArt_Odyssey>오디세이 외형</OLWC_CerebrexArt_Odyssey>
   <!-- EN: The cerebrex node will keep Odyssey's own art. -->

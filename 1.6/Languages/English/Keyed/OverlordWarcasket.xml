@@ -31,28 +31,28 @@
   <OLWC_SectionResurrect>Resurrect mech</OLWC_SectionResurrect>
 
   <OLWC_Charges>Charge capacity</OLWC_Charges>
-  <OLWC_ChargesDesc>The number of resurrection charges the armor holds when full. Default: {0}.</OLWC_ChargesDesc>
+  <OLWC_ChargesDesc>The number of resurrection charges the armor holds when full.</OLWC_ChargesDesc>
 
   <OLWC_ChargesPerDay>Charges recharged per day</OLWC_ChargesPerDay>
-  <OLWC_ChargesPerDayDesc>The number of charges the armor recharges on its own each day. At 0, it will only gain charges by reloading. Default: {0}.</OLWC_ChargesPerDayDesc>
+  <OLWC_ChargesPerDayDesc>The number of charges the armor recharges on its own each day. At 0, it will only gain charges by reloading.</OLWC_ChargesPerDayDesc>
 
   <OLWC_ReloadCost>Reload cost per charge</OLWC_ReloadCost>
-  <OLWC_ReloadCostDesc>The number of {1} it takes to reload one charge. Default: {0}.</OLWC_ReloadCostDesc>
+  <OLWC_ReloadCostDesc>The number of {1} it takes to reload one charge.</OLWC_ReloadCostDesc>
 
   <OLWC_CorpseAge>Maximum corpse age</OLWC_CorpseAge>
-  <OLWC_CorpseAgeDesc>How long after a mech's death it can still be resurrected, in game time. At the highest setting, there will be no limit. Default: {0}.</OLWC_CorpseAgeDesc>
+  <OLWC_CorpseAgeDesc>How long after a mech's death it can still be resurrected, in game time. At the highest setting, there will be no limit.</OLWC_CorpseAgeDesc>
   <OLWC_Unlimited>Unlimited</OLWC_Unlimited>
 
   <OLWC_CastTime>Casting time</OLWC_CastTime>
-  <OLWC_CastTimeDesc>How long the pilot takes to start a resurrection. Default: {0}.</OLWC_CastTimeDesc>
+  <OLWC_CastTimeDesc>How long the pilot takes to start a resurrection.</OLWC_CastTimeDesc>
 
   <OLWC_Cooldown>Cooldown</OLWC_Cooldown>
-  <OLWC_CooldownDesc>The time the pilot must wait after a resurrection before starting another. Default: {0}.</OLWC_CooldownDesc>
+  <OLWC_CooldownDesc>The time the pilot must wait after a resurrection before starting another.</OLWC_CooldownDesc>
   <OLWC_Range>Range</OLWC_Range>
-  <OLWC_RangeDesc>How close the pilot must be to the mech to start a resurrection, in cells. Line of sight is required. At the highest setting, the pilot can resurrect a mech anywhere on the map. Default: {0}.</OLWC_RangeDesc>
+  <OLWC_RangeDesc>How close the pilot must be to the mech to start a resurrection, in cells. Line of sight is required. At the highest setting, the pilot can resurrect a mech anywhere on the map.</OLWC_RangeDesc>
 
   <OLWC_SparkFrequency>Spark frequency</OLWC_SparkFrequency>
-  <OLWC_SparkFrequencyDesc>How often your pilots' armor crackles with red sparks, where 100% is as often as an apocriton. At 0%, the armor will not spark at all. Default: {0}.</OLWC_SparkFrequencyDesc>
+  <OLWC_SparkFrequencyDesc>How often your pilots' armor crackles with red sparks, where 100% is as often as an apocriton. At 0%, the armor will not spark at all.</OLWC_SparkFrequencyDesc>
 
   <OLWC_RequireMechlink>Require a mechlink</OLWC_RequireMechlink>
   <OLWC_RequireMechlinkDesc>When enabled, only a mechanitor pilot can use resurrect mech. When disabled, any pilot can resurrect your mechs.</OLWC_RequireMechlinkDesc>
@@ -81,7 +81,7 @@
   <OLWC_StunPulseTrigger_DownedDesc>The armor will release its pulse each time the pilot is downed, but not when they die.</OLWC_StunPulseTrigger_DownedDesc>
 
   <OLWC_StunPulseRadius>Pulse radius</OLWC_StunPulseRadius>
-  <OLWC_StunPulseRadiusDesc>How far the pulse reaches from the pilot, in cells. Walls will block it. Default: {0}.</OLWC_StunPulseRadiusDesc>
+  <OLWC_StunPulseRadiusDesc>How far the pulse reaches from the pilot, in cells. Walls will block it.</OLWC_StunPulseRadiusDesc>
 
   <OLWC_StunPulseSummary_Death>When the pilot dies, the armor stuns every mech within {0} cells for {1}, including your own.</OLWC_StunPulseSummary_Death>
   <OLWC_StunPulseSummary_Downed>When the pilot is downed, the armor stuns every mech within {0} cells for {1}, including your own.</OLWC_StunPulseSummary_Downed>
@@ -133,7 +133,7 @@
   <!-- Cerebrex node art, shown with Odyssey only (Source/1.6/Settings/CerebrexArtSetting.cs, CerebrexNode.cs; the choice picks a branch of 1.6/Mods/Odyssey/Patches/CerebrexNodeArt.xml). The _<choice> keys end in a CerebrexArt name. -->
   <OLWC_SectionCerebrex>Cerebrex node</OLWC_SectionCerebrex>
   <OLWC_CerebrexArt>Cerebrex node art</OLWC_CerebrexArt>
-  <OLWC_CerebrexArtDesc>The art used for Odyssey's cerebrex node. The new art is higher resolution, and you can choose how much of it a dye will color. Default: {0}.</OLWC_CerebrexArtDesc>
+  <OLWC_CerebrexArtDesc>The art used for Odyssey's cerebrex node. The new art is higher resolution, and you can choose how much of it a dye will color.</OLWC_CerebrexArtDesc>
   <OLWC_CerebrexArt_Odyssey>Odyssey's art</OLWC_CerebrexArt_Odyssey>
   <OLWC_CerebrexArt_OdysseyDesc>The cerebrex node will keep Odyssey's own art.</OLWC_CerebrexArt_OdysseyDesc>
   <OLWC_CerebrexArt_DyeAll>New art, fully dyed</OLWC_CerebrexArt_DyeAll>

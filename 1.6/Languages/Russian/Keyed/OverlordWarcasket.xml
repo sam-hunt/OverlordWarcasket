@@ -56,44 +56,44 @@
 
   <!-- EN: Charge capacity -->
   <OLWC_Charges>Запас зарядов</OLWC_Charges>
-  <!-- EN: The number of resurrection charges the armor holds when full. Default: {0}. -->
-  <OLWC_ChargesDesc>Сколько зарядов воскрешения вмещает полностью заряженная броня. По умолчанию: {0}.</OLWC_ChargesDesc>
+  <!-- EN: The number of resurrection charges the armor holds when full. -->
+  <OLWC_ChargesDesc>Сколько зарядов воскрешения вмещает полностью заряженная броня.</OLWC_ChargesDesc>
 
   <!-- EN: Charges recharged per day -->
   <OLWC_ChargesPerDay>Восстановление зарядов в день</OLWC_ChargesPerDay>
-  <!-- EN: The number of charges the armor recharges on its own each day. At 0, it will only gain charges by reloading. Default: {0}. -->
-  <OLWC_ChargesPerDayDesc>Сколько зарядов броня восстанавливает сама за день. При значении 0 новые заряды можно будет получить только перезарядкой. По умолчанию: {0}.</OLWC_ChargesPerDayDesc>
+  <!-- EN: The number of charges the armor recharges on its own each day. At 0, it will only gain charges by reloading. -->
+  <OLWC_ChargesPerDayDesc>Сколько зарядов броня восстанавливает сама за день. При значении 0 новые заряды можно будет получить только перезарядкой.</OLWC_ChargesPerDayDesc>
 
   <!-- EN: Reload cost per charge -->
   <OLWC_ReloadCost>Цена перезарядки одного заряда</OLWC_ReloadCost>
-  <!-- EN: The number of {1} it takes to reload one charge. Default: {0}. -->
-  <OLWC_ReloadCostDesc>Сколько предметов уходит на перезарядку одного заряда. Для неё используется: {1}. По умолчанию: {0}.</OLWC_ReloadCostDesc>
+  <!-- EN: The number of {1} it takes to reload one charge. -->
+  <OLWC_ReloadCostDesc>Сколько предметов уходит на перезарядку одного заряда. Для неё используется: {1}.</OLWC_ReloadCostDesc>
 
   <!-- EN: Maximum corpse age -->
   <OLWC_CorpseAge>Максимальный возраст трупа</OLWC_CorpseAge>
-  <!-- EN: How long after a mech's death it can still be resurrected, in game time. At the highest setting, there will be no limit. Default: {0}. -->
-  <OLWC_CorpseAgeDesc>Сколько игрового времени после гибели механоида его ещё можно воскресить. На максимальном значении ограничения не будет. По умолчанию: {0}.</OLWC_CorpseAgeDesc>
+  <!-- EN: How long after a mech's death it can still be resurrected, in game time. At the highest setting, there will be no limit. -->
+  <OLWC_CorpseAgeDesc>Сколько игрового времени после гибели механоида его ещё можно воскресить. На максимальном значении ограничения не будет.</OLWC_CorpseAgeDesc>
   <!-- EN: Unlimited -->
   <OLWC_Unlimited>Не ограничен</OLWC_Unlimited>
 
   <!-- EN: Casting time -->
   <OLWC_CastTime>Время для подготовки</OLWC_CastTime>
-  <!-- EN: How long the pilot takes to start a resurrection. Default: {0}. -->
-  <OLWC_CastTimeDesc>Сколько времени пилот готовится к воскрешению. По умолчанию: {0}.</OLWC_CastTimeDesc>
+  <!-- EN: How long the pilot takes to start a resurrection. -->
+  <OLWC_CastTimeDesc>Сколько времени пилот готовится к воскрешению.</OLWC_CastTimeDesc>
 
   <!-- EN: Cooldown -->
   <OLWC_Cooldown>Перезарядка</OLWC_Cooldown>
-  <!-- EN: The time the pilot must wait after a resurrection before starting another. Default: {0}. -->
-  <OLWC_CooldownDesc>Пауза после воскрешения, прежде чем пилот сможет начать следующее. По умолчанию: {0}.</OLWC_CooldownDesc>
+  <!-- EN: The time the pilot must wait after a resurrection before starting another. -->
+  <OLWC_CooldownDesc>Пауза после воскрешения, прежде чем пилот сможет начать следующее.</OLWC_CooldownDesc>
   <!-- EN: Range -->
   <OLWC_Range>Дальность</OLWC_Range>
-  <!-- EN: How close the pilot must be to the mech to start a resurrection, in cells. Line of sight is required. At the highest setting, the pilot can resurrect a mech anywhere on the map. Default: {0}. -->
-  <OLWC_RangeDesc>С какого расстояния в клетках пилот может начать воскрешение механоида. Пилот должен видеть механоида. На максимальном значении пилот сможет воскресить механоида в любой точке карты. По умолчанию: {0}.</OLWC_RangeDesc>
+  <!-- EN: How close the pilot must be to the mech to start a resurrection, in cells. Line of sight is required. At the highest setting, the pilot can resurrect a mech anywhere on the map. -->
+  <OLWC_RangeDesc>С какого расстояния в клетках пилот может начать воскрешение механоида. Пилот должен видеть механоида. На максимальном значении пилот сможет воскресить механоида в любой точке карты.</OLWC_RangeDesc>
 
   <!-- EN: Spark frequency -->
   <OLWC_SparkFrequency>Частота искр</OLWC_SparkFrequency>
-  <!-- EN: How often your pilots' armor crackles with red sparks, where 100% is as often as an apocriton. At 0%, the armor will not spark at all. Default: {0}. -->
-  <OLWC_SparkFrequencyDesc>Как часто на броне ваших пилотов вспыхивают красные искры. При 100% они появляются так же часто, как у апокритона, а при 0% искр не будет совсем. По умолчанию: {0}.</OLWC_SparkFrequencyDesc>
+  <!-- EN: How often your pilots' armor crackles with red sparks, where 100% is as often as an apocriton. At 0%, the armor will not spark at all. -->
+  <OLWC_SparkFrequencyDesc>Как часто на броне ваших пилотов вспыхивают красные искры. При 100% они появляются так же часто, как у апокритона, а при 0% искр не будет совсем.</OLWC_SparkFrequencyDesc>
 
   <!-- EN: Require a mechlink -->
   <OLWC_RequireMechlink>Требовать мехлинк</OLWC_RequireMechlink>
@@ -143,8 +143,8 @@
 
   <!-- EN: Pulse radius -->
   <OLWC_StunPulseRadius>Радиус разряда</OLWC_StunPulseRadius>
-  <!-- EN: How far the pulse reaches from the pilot, in cells. Walls will block it. Default: {0}. -->
-  <OLWC_StunPulseRadiusDesc>На сколько клеток от пилота расходится разряд. Сквозь стены он не проходит. По умолчанию: {0}.</OLWC_StunPulseRadiusDesc>
+  <!-- EN: How far the pulse reaches from the pilot, in cells. Walls will block it. -->
+  <OLWC_StunPulseRadiusDesc>На сколько клеток от пилота расходится разряд. Сквозь стены он не проходит.</OLWC_StunPulseRadiusDesc>
 
   <!-- EN: When the pilot dies, the armor stuns every mech within {0} cells for {1}, including your own. -->
   <OLWC_StunPulseSummary_Death>Когда пилот погибает, броня оглушает на {1} всех механоидов в радиусе {0} кл, включая ваших.</OLWC_StunPulseSummary_Death>
@@ -238,8 +238,8 @@
   <OLWC_SectionCerebrex>Узел церебрекса</OLWC_SectionCerebrex>
   <!-- EN: Cerebrex node art -->
   <OLWC_CerebrexArt>Графика узла церебрекса</OLWC_CerebrexArt>
-  <!-- EN: The art used for Odyssey's cerebrex node. The new art is higher resolution, and you can choose how much of it a dye will color. Default: {0}. -->
-  <OLWC_CerebrexArtDesc>Какую графику использовать для узла церебрекса из Odyssey. Новая графика более детальная, и можно выбрать, какую её часть окрасит краситель. По умолчанию: {0}.</OLWC_CerebrexArtDesc>
+  <!-- EN: The art used for Odyssey's cerebrex node. The new art is higher resolution, and you can choose how much of it a dye will color. -->
+  <OLWC_CerebrexArtDesc>Какую графику использовать для узла церебрекса из Odyssey. Новая графика более детальная, и можно выбрать, какую её часть окрасит краситель.</OLWC_CerebrexArtDesc>
   <!-- EN: Odyssey's art -->
   <OLWC_CerebrexArt_Odyssey>Графика Odyssey</OLWC_CerebrexArt_Odyssey>
   <!-- EN: The cerebrex node will keep Odyssey's own art. -->

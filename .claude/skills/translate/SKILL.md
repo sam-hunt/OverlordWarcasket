@@ -71,9 +71,9 @@ notes for the shim or flow edit this repo owes before continuing.
     row's value shows it, as Core's short period form does (`LetterSecond`,
     `LetterHour`, `LetterDay`; a count as "1"; the range a bare number of
     cells, which its tooltip names, or `OLWC_Unlimited` at its last stop, as
-    the corpse window shows). Each tooltip takes one `{0}`, the default
-    value as the row shows it; keep it. The reload cost's also takes `{1}`,
-    the reload item's plural label.
+    the corpse window shows). The sliders' tooltips name no default,
+    which `OLWC_DefaultSuffix` marks beside the value; the reload cost's
+    takes only `{1}`, the reload item's plural label.
     The switch's tooltip takes none; `OLWC_SwitchDefault` takes `{0}`, the
     `OLWC_SwitchOn` / `OLWC_SwitchOff` word already coloured.
     `OLWC_ResurrectSummary` takes `{0}` the charge capacity, `{1}` the
@@ -111,14 +111,13 @@ notes for the shim or flow edit this repo owes before continuing.
     range suffixes; `OLWC_CommandRangeRadiusDesc` `{0}` the normal range and
     `{1}` the default; `OLWC_CommandRangeNoneDesc` and
     `OLWC_CommandRangeSummaryNone` `{0}` cells. Mech stun pulse:
-    `OLWC_StunPulseRadiusDesc` `{0}` the default radius in cells; the two
+    `OLWC_StunPulseRadiusDesc` no placeholder; the two
     `OLWC_StunPulseSummary_*` keys `{0}` the radius in cells and `{1}` the
     length of the stun, already carrying its unit letter; "mech stun pulse"
     as Biotech renders its `MechStunPulseWarning` key, and "is downed" as
     Core's `AbilityCantApplyDowned` does. Cerebrex node art (shown with
-    Odyssey only): `OLWC_CerebrexArtDesc` `{0}` the default choice's label,
-    one of the `OLWC_CerebrexArt_*` labels; the node and dye are named as
-    Odyssey's `Apparel_CerebrexNode` and Core's `Dye` are.
+    Odyssey only): `OLWC_CerebrexArtDesc` no placeholder; the node and dye
+    are named as Odyssey's `Apparel_CerebrexNode` and Core's `Dye` are.
   - the resurrect mech's runtime strings. `OLWC_NoCharges` (the disabled
     reason, no placeholder); `OLWC_NotMechanitor` takes `{0}` the pilot's
     name; `OLWC_NotMechCorpse`, `OLWC_CannotResurrectClass`,

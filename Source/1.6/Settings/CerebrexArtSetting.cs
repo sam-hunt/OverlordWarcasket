@@ -98,7 +98,7 @@ public sealed class CerebrexArtSetting : IPatchSetting
     public void DoRows(Listing_Standard listing, CerebrexArt live)
     {
         CommandRangeSetting.GroupLabel(listing, "OLWC_CerebrexArt".Translate() + "OLWC_RequiresRestartSuffix".Translate(),
-            "OLWC_CerebrexArtDesc".Translate(Label(Default)), enabled: true);
+            "OLWC_CerebrexArtDesc".Translate(), enabled: true);
         Tiles(listing, live);
         listing.Gap(GroupGap);
         Swatches(listing);
