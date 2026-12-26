@@ -198,6 +198,7 @@ notes for the shim or flow edit this repo owes before continuing.
   "warcasket" recorded in that language's glossary. The title is coupled to
   the Keyed `OLWC_SettingsCategory` (the settings window's header,
   `WORKSHOP_TITLE_KEY`), so translate the two together.
+  German has none (in game only).
 
 ## This mod's grounding domain
 

@@ -31,7 +31,9 @@ palette) from screen recordings kept outside the repo.
 
 One file per language, named after the RimWorld language folders in
 `1.6/Languages/`. English is the source of truth; the others are
-machine-assisted first passes pending native review. Format:
+machine-assisted first passes pending native review. German has no file: it
+ships in game only and its players get the English page
+(`l10n/workshop.md`). Format:
 
 - Line 1: the Workshop title for that language
 - Line 2: blank
@@ -57,5 +59,5 @@ differ: schinese, koreana, brazilian, latam, ...). The `release` skill diffs
 `English.txt` against the last stable release tag and refreshes the translations
 whenever it changed.
 
-Every shipped language has a description file; the non-English ones are
-machine-assisted first passes pending native review.
+Every shipped language but German has a description file; the non-English
+ones are machine-assisted first passes pending native review.
