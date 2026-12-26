@@ -81,7 +81,8 @@ arithmetic, the trait mirror's tag and work type rules, the command range's dist
 ladder, the resurrector's cost table, gauge count and reload rule, the cast range's no-limit
 rule, slider stops and ring cells, the stun pulse's trigger rule, display scale and def wiring,
 the ancient pilot's chance rule, def wiring and the two vanilla methods its patches bind by
-name, and the mask that keeps the set off generated pawns.
+name, the psychic settings' arithmetic, stat entry rule, shipped offsets and the private vanilla
+field they clear by name, and the mask that keeps the set off generated pawns.
 
 ## Layout
 

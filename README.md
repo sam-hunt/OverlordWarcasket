@@ -62,6 +62,11 @@ mechanitor. A mechanitor wearing the shoulders can order them anywhere on the sa
 settings can extend that to other maps and caravans, or limit it to a set distance. They can also
 move the range to the helmet or give it to every mechanitor.
 
+### Psychic sensitivity
+
+A pilot needs some psychic sensitivity to install a mechlink, so only the torso lowers it, by 50%.
+The mod settings can change how much each piece lowers or raises it.
+
 ## Requirements
 
 - **RimWorld 1.6** or **1.7**

@@ -17,7 +17,9 @@
       shell pays the suit's chips for two thirds of its bandwidth and the resurrector.
     - PsychicSensitivity -0.5, the tier's. The helmet carries none (its header), so a baseline
       pilot keeps 50% where the tier's other sets leave none; a psychically dull pilot (-0.5
-      of their own) reaches zero and can take no mechlink while suited.
+      of their own) reaches zero and can take no mechlink while suited. Every piece's offset
+      is a settings slider (Source/1.6/Settings/PsychicSetting.cs has the range), the
+      shoulders' and the helmet's starting from none.
     - Sharp 2 / Blunt 1 / Heat 1 on all three pieces, and EnergyShieldEnergyMax 1.5 at
       EnergyShieldRechargeRate 0.01: the tier's baseline. Blunt 1.5 and the larger shields
       are other sets' specialties.

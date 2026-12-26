@@ -60,6 +60,11 @@ namespace OverlordWarcasket;
 // two pieces, so it is skipped when either is missing or neither carries the extension, and
 // shown without the ability's defs.
 //
+// The psychic sensitivity section is a slider for each piece (PsychicSetting), written onto the
+// PsychicSensitivity entry of its equippedStatOffsets, which vanilla's stat reads on every call.
+// Its header carries the section's own text and one of Biotech's psychic genes as its icon, by
+// the sliders' total. It needs only the pieces' defs, and is skipped when none is found.
+//
 // The work section is one checkbox per work type the trait mirror leaves to the player
 // (WorkSetting over WorkProfile.Toggleable), written onto the overlord trait's disabledWorkTypes
 // through WorkProfile.Apply, which also refreshes every entombed pilot; the mirror's own rule is
@@ -108,6 +113,7 @@ public class OverlordWarcasketSettings : ModSettings
     public readonly WorkSetting work = new();
     public readonly CommandRangeSetting commandRange = new();
     public readonly StunPulseSetting stunPulse = new();
+    public readonly PsychicSetting psychic = new();
 
     // The cooldown is game hours up to ten days, banded so one slider spans a gap between casts
     // in a fight and one between raids: real seconds at normal speed up to ten (quarter, then
@@ -244,14 +250,15 @@ public class OverlordWarcasketSettings : ModSettings
         work.ExposeData();
         commandRange.ExposeData();
         stunPulse.ExposeData();
+        psychic.ExposeData();
         foreach (Tunable tunable in All)
             tunable.ExposeData();
     }
 
     // Reads the def-backed defaults before the first ApplyToDefs overwrites them; defs must be
     // loaded, so ModInit's static constructor calls this, never the Mod constructor. The cerebrex
-    // node's, the command range's, the stun pulse's and the ancient pilot's come first, needing
-    // none of the ability's defs.
+    // node's, the command range's, the stun pulse's, the psychic offsets' and the ancient
+    // pilot's come first, needing none of the ability's defs.
     public void LoadDefaultsFromDefs()
     {
         cerebrexNode = CerebrexNode.Def;
@@ -263,6 +270,7 @@ public class OverlordWarcasketSettings : ModSettings
         }
         commandRange.LoadDefaults();
         stunPulse.LoadDefaults();
+        psychic.LoadDefaults();
         ancientPilotProps = AncientPilot.Extension;
         if (ancientPilotProps != null)
             ancientPilot.DefaultValue = ancientPilotProps.enabled;
@@ -304,14 +312,15 @@ public class OverlordWarcasketSettings : ModSettings
         defaultsLoaded = true;
     }
 
-    // The work profile, the command range, the stun pulse and the ancient pilot go first: they
-    // need none of the ability's defs, so a saved choice still holds while they are missing,
+    // The work profile, the command range, the stun pulse, the psychic offsets and the ancient
+    // pilot go first: they need none of the ability's defs, so a saved choice still holds while they are missing,
     // though the page is unavailable to change it. The cerebrex art choice writes nothing here; its patch read it at startup.
     public void ApplyToDefs()
     {
         WorkProfile.Apply(work.IsOpen);
         commandRange.Apply();
         stunPulse.Apply();
+        psychic.Apply();
         if (ancientPilotProps != null)
             ancientPilotProps.enabled = ancientPilot.Value;
         if (!defaultsLoaded || !TryGetDefs(out Defs defs))
@@ -402,6 +411,13 @@ public class OverlordWarcasketSettings : ModSettings
             SummaryRow(listing, commandRange.Summary);
             commandRange.DoRows(listing);
         }
+        if (psychic.Available)
+        {
+            SectionHeader(listing, "OLWC_SectionPsychic", psychic.Icon,
+                HeaderTip("OLWC_SectionPsychic".Translate(), "OLWC_SectionPsychicDesc".Translate()));
+            SummaryRow(listing, psychic.Summary);
+            psychic.DoRows(listing);
+        }
         if (WorkProfile.Toggleable.Count > 0)
         {
             SectionHeader(listing, "OLWC_SectionWork", workIcon, HeaderTip("OLWC_SectionWork".Translate(), "OLWC_SectionWorkDesc".Translate()));
@@ -435,6 +451,7 @@ public class OverlordWarcasketSettings : ModSettings
             work.Reset();
             commandRange.Reset();
             stunPulse.Reset();
+            psychic.Reset();
             foreach (Tunable tunable in All)
                 tunable.Reset();
         }

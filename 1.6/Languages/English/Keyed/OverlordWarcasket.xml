@@ -130,6 +130,20 @@
   <OLWC_CommandRangeReachAnywhere>anywhere, even on another map</OLWC_CommandRangeReachAnywhere>
   <OLWC_CommandRangeReachRadius>to within {0} cells</OLWC_CommandRangeReachRadius>
 
+  <!-- Psychic sensitivity (Source/1.6/Settings/PsychicSetting.cs): one row for each piece of the set, labeled by the piece -->
+  <OLWC_SectionPsychic>Psychic sensitivity</OLWC_SectionPsychic>
+  <OLWC_SectionPsychicDesc>Each piece of the overlord warcasket can change the psychic sensitivity of the pilot wearing it. Below zero a piece will dull the pilot to psychic effects, and above zero it will make them more sensitive. A pilot needs some psychic sensitivity to install a mechlink.</OLWC_SectionPsychicDesc>
+  <OLWC_PsychicArmor>Torso</OLWC_PsychicArmor>
+  <OLWC_PsychicArmorDesc>How much the torso of the overlord warcasket will raise or lower its pilot's psychic sensitivity.</OLWC_PsychicArmorDesc>
+  <OLWC_PsychicShoulders>Shoulders</OLWC_PsychicShoulders>
+  <OLWC_PsychicShouldersDesc>How much the overlord warcasket shoulders will raise or lower the pilot's psychic sensitivity.</OLWC_PsychicShouldersDesc>
+  <OLWC_PsychicHelmet>Helmet</OLWC_PsychicHelmet>
+  <OLWC_PsychicHelmetDesc>How much the overlord warcasket helmet will raise or lower the pilot's psychic sensitivity.</OLWC_PsychicHelmetDesc>
+  <!-- {0} is the three rows' sum as a signed percentage, such as "-50%" or "+60%", and {1} the psychic sensitivity a baseliner ends up with in the full set, such as "50%". The second key follows the first, after a space, when {1} is 0%. The third is for a sum of zero -->
+  <OLWC_PsychicSummary>The full set changes its pilot's psychic sensitivity by {0}, leaving a baseliner at {1}.</OLWC_PsychicSummary>
+  <OLWC_PsychicSummaryDeaf>A pilot at 0% cannot install a mechlink.</OLWC_PsychicSummaryDeaf>
+  <OLWC_PsychicSummaryNone>The full set does not change its pilot's psychic sensitivity.</OLWC_PsychicSummaryNone>
+
   <!-- Cerebrex node art, shown with Odyssey only (Source/1.6/Settings/CerebrexArtSetting.cs, CerebrexNode.cs; the choice picks a branch of 1.6/Mods/Odyssey/Patches/CerebrexNodeArt.xml). The _<choice> keys end in a CerebrexArt name. -->
   <OLWC_SectionCerebrex>Cerebrex node</OLWC_SectionCerebrex>
   <OLWC_CerebrexArt>Cerebrex node art</OLWC_CerebrexArt>

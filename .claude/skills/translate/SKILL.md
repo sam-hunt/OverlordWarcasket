@@ -115,7 +115,11 @@ notes for the shim or flow edit this repo owes before continuing.
     `OLWC_StunPulseSummary_*` keys `{0}` the radius in cells and `{1}` the
     length of the stun, already carrying its unit letter; "mech stun pulse"
     as Biotech renders its `MechStunPulseWarning` key, and "is downed" as
-    Core's `AbilityCantApplyDowned` does. Cerebrex node art (shown with
+    Core's `AbilityCantApplyDowned` does. Psychic sensitivity:
+    `OLWC_PsychicSummary` `{0}` the full set's signed percentage and `{1}`
+    the baseliner's percentage, no placeholder in the others; the stat is
+    named as Core's `PsychicSensitivity` is and the mechlink as Biotech's
+    `Mechlink`. Cerebrex node art (shown with
     Odyssey only): `OLWC_CerebrexArtDesc` no placeholder; the node and dye
     are named as Odyssey's `Apparel_CerebrexNode` and Core's `Dye` are.
   - the resurrect mech's runtime strings. `OLWC_NoCharges` (the disabled

@@ -11,6 +11,8 @@
     - HackingSpeed 0.2 for the hacking the overlord trait leaves the pilot. No vanilla apparel
       carries the stat.
     - No MechBandwidth: the helmet's 12 and the armor's 8 are the set's.
+    - No PsychicSensitivity offset, as on every VFEP shoulder pad. The settings' slider adds
+      one, as on every piece (the armor's header).
     - costList: ComponentSpacer 2 / Plasteel 60 is the Controller shoulders' price, the
       plasteel about 0.4 of the armor's as across the tier. SignalChip 2 is the price of
       Biotech's bandwidth pack, so the command range has a price and the set's chips climb

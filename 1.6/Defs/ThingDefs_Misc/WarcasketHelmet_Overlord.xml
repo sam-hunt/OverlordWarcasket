@@ -17,7 +17,8 @@
       if three Shooting levels lower.
     - No PsychicSensitivity offset, where the Controller's helmet has -0.5. With the armor's
       -0.5 that would leave a baseline pilot at zero, and CompUseEffect_InstallImplant refuses
-      a mechlink (requiresPsychicallySensitive) to a pawn at zero.
+      a mechlink (requiresPsychicallySensitive) to a pawn at zero. The settings' slider adds
+      one, as on every piece (the armor's header).
     - costList: ComponentSpacer 6 is the mechlord helmet's. Of its two NanostructuringChips
       one is traded for the war queen's PowerfocusChip, the chip Biotech's integrator headset
       pays for its bandwidth; the trade keeps the set from asking the apocriton four times
