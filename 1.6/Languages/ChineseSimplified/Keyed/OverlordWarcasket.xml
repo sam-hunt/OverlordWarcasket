@@ -233,6 +233,31 @@
   <!-- EN: to within {0} cells -->
   <OLWC_CommandRangeReachRadius>{0}格以内的位置</OLWC_CommandRangeReachRadius>
 
+  <!-- Psychic sensitivity (Source/1.6/Settings/PsychicSetting.cs): one row for each piece of the set, labeled by the piece -->
+  <!-- EN: Psychic sensitivity -->
+  <OLWC_SectionPsychic>心灵敏感度</OLWC_SectionPsychic>
+  <!-- EN: Each piece of the overlord warcasket can change the psychic sensitivity of the pilot wearing it. Below zero a piece will dull the pilot to psychic effects, and above zero it will make them more sensitive. A pilot needs some psychic sensitivity to install a mechlink. -->
+  <OLWC_SectionPsychicDesc>霸主型战棺的每个部件都可以改变驾驶员的心灵敏感度。设定值低于零时，驾驶员对心灵影响会变得迟钝，高于零时则会更加敏感。驾驶员需要具备一定的心灵敏感度才能植入机控中枢。</OLWC_SectionPsychicDesc>
+  <!-- EN: Torso -->
+  <OLWC_PsychicArmor>躯干</OLWC_PsychicArmor>
+  <!-- EN: How much the torso of the overlord warcasket will raise or lower its pilot's psychic sensitivity. -->
+  <OLWC_PsychicArmorDesc>霸主型战棺的躯干部分使驾驶员心灵敏感度提高或降低的幅度。</OLWC_PsychicArmorDesc>
+  <!-- EN: Shoulders -->
+  <OLWC_PsychicShoulders>护肩</OLWC_PsychicShoulders>
+  <!-- EN: How much the overlord warcasket shoulders will raise or lower the pilot's psychic sensitivity. -->
+  <OLWC_PsychicShouldersDesc>霸主型战棺护肩使驾驶员心灵敏感度提高或降低的幅度。</OLWC_PsychicShouldersDesc>
+  <!-- EN: Helmet -->
+  <OLWC_PsychicHelmet>头盔</OLWC_PsychicHelmet>
+  <!-- EN: How much the overlord warcasket helmet will raise or lower the pilot's psychic sensitivity. -->
+  <OLWC_PsychicHelmetDesc>霸主型战棺头盔使驾驶员心灵敏感度提高或降低的幅度。</OLWC_PsychicHelmetDesc>
+  <!-- {0} is the three rows' sum as a signed percentage, such as "-50%" or "+60%", and {1} the psychic sensitivity a baseliner ends up with in the full set, such as "50%". The second key follows the first, after a space, when {1} is 0%. The third is for a sum of zero -->
+  <!-- EN: The full set changes its pilot's psychic sensitivity by {0}, leaving a baseliner at {1}. -->
+  <OLWC_PsychicSummary>整套战棺会让驾驶员的心灵敏感度变化{0}，智人种的最终数值为{1}。</OLWC_PsychicSummary>
+  <!-- EN: A pilot at 0% cannot install a mechlink. -->
+  <OLWC_PsychicSummaryDeaf>心灵敏感度为0%的驾驶员无法植入机控中枢。</OLWC_PsychicSummaryDeaf>
+  <!-- EN: The full set does not change its pilot's psychic sensitivity. -->
+  <OLWC_PsychicSummaryNone>整套战棺不会改变驾驶员的心灵敏感度。</OLWC_PsychicSummaryNone>
+
   <!-- Cerebrex node art, shown with Odyssey only (Source/1.6/Settings/CerebrexArtSetting.cs, CerebrexNode.cs; the choice picks a branch of 1.6/Mods/Odyssey/Patches/CerebrexNodeArt.xml). The _<choice> keys end in a CerebrexArt name. -->
   <!-- EN: Cerebrex node -->
   <OLWC_SectionCerebrex>主脑节点</OLWC_SectionCerebrex>

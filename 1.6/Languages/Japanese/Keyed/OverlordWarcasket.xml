@@ -233,6 +233,31 @@
   <!-- EN: to within {0} cells -->
   <OLWC_CommandRangeReachRadius>{0}タイル以内の範囲で</OLWC_CommandRangeReachRadius>
 
+  <!-- Psychic sensitivity (Source/1.6/Settings/PsychicSetting.cs): one row for each piece of the set, labeled by the piece -->
+  <!-- EN: Psychic sensitivity -->
+  <OLWC_SectionPsychic>精神感応性</OLWC_SectionPsychic>
+  <!-- EN: Each piece of the overlord warcasket can change the psychic sensitivity of the pilot wearing it. Below zero a piece will dull the pilot to psychic effects, and above zero it will make them more sensitive. A pilot needs some psychic sensitivity to install a mechlink. -->
+  <OLWC_SectionPsychicDesc>オーバーロード・ウォーキャスケットの各パーツは,装着したパイロットの精神感応性を変化させることができます.0未満にするとパイロットは精神的な影響に鈍感になり,0より大きくすると敏感になります.メカリンクをインストールするには,ある程度の精神感応性が必要です.</OLWC_SectionPsychicDesc>
+  <!-- EN: Torso -->
+  <OLWC_PsychicArmor>胴体</OLWC_PsychicArmor>
+  <!-- EN: How much the torso of the overlord warcasket will raise or lower its pilot's psychic sensitivity. -->
+  <OLWC_PsychicArmorDesc>オーバーロード・ウォーキャスケットの胴体によって,パイロットの精神感応性が増減する量です.</OLWC_PsychicArmorDesc>
+  <!-- EN: Shoulders -->
+  <OLWC_PsychicShoulders>ショルダーアーマー</OLWC_PsychicShoulders>
+  <!-- EN: How much the overlord warcasket shoulders will raise or lower the pilot's psychic sensitivity. -->
+  <OLWC_PsychicShouldersDesc>オーバーロード・ウォーキャスケットショルダーアーマーによって,パイロットの精神感応性が増減する量です.</OLWC_PsychicShouldersDesc>
+  <!-- EN: Helmet -->
+  <OLWC_PsychicHelmet>ヘルメット</OLWC_PsychicHelmet>
+  <!-- EN: How much the overlord warcasket helmet will raise or lower the pilot's psychic sensitivity. -->
+  <OLWC_PsychicHelmetDesc>オーバーロード・ウォーキャスケットヘルメットによって,パイロットの精神感応性が増減する量です.</OLWC_PsychicHelmetDesc>
+  <!-- {0} is the three rows' sum as a signed percentage, such as "-50%" or "+60%", and {1} the psychic sensitivity a baseliner ends up with in the full set, such as "50%". The second key follows the first, after a space, when {1} is 0%. The third is for a sum of zero -->
+  <!-- EN: The full set changes its pilot's psychic sensitivity by {0}, leaving a baseliner at {1}. -->
+  <OLWC_PsychicSummary>一式を装着すると,パイロットの精神感応性が{0}変化します.ベースライナーの場合は{1}になります.</OLWC_PsychicSummary>
+  <!-- EN: A pilot at 0% cannot install a mechlink. -->
+  <OLWC_PsychicSummaryDeaf>精神感応性が0%のパイロットは,メカリンクをインストールできません.</OLWC_PsychicSummaryDeaf>
+  <!-- EN: The full set does not change its pilot's psychic sensitivity. -->
+  <OLWC_PsychicSummaryNone>一式を装着しても,パイロットの精神感応性は変化しません.</OLWC_PsychicSummaryNone>
+
   <!-- Cerebrex node art, shown with Odyssey only (Source/1.6/Settings/CerebrexArtSetting.cs, CerebrexNode.cs; the choice picks a branch of 1.6/Mods/Odyssey/Patches/CerebrexNodeArt.xml). The _<choice> keys end in a CerebrexArt name. -->
   <!-- EN: Cerebrex node -->
   <OLWC_SectionCerebrex>セレブレックスノード</OLWC_SectionCerebrex>

@@ -83,6 +83,8 @@ is the worked example for this language.
 | stun (verb) | 使…暈眩, duration after: 暈眩{1} | Odyssey 可以使目標短暫暈眩; Core `Stun.label` 昏迷 reads as a coma, so not used in prose. |
 | downed / falls (pilot) | 倒地 (downed) / 倒下 (falls, death or downed) | Core `Downed.label` 倒地, 救援倒地的人員. |
 | resurrect mech range (setting) | 距離 | Core `Ability_Range.label`; Keyed `Range` 射程 is the weapon slot. Line of sight phrased 位於駕駛員的視線內. |
+| install a mechlink | 安裝機絆 | Biotech `Mechlink.comps.CompUsableImplant.useLabel` (安裝{0_label}成為御機使) |
+| psychic sensitivity / baseliner (the settings' psychic section) | 心靈敏感度 / 一般人類 | Core `PsychicSensitivity.label`; Biotech `Baseliner.label`, `Genie.description` |
 
 ## Pending native review
 

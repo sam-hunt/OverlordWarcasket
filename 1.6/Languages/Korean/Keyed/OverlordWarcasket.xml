@@ -233,6 +233,31 @@
   <!-- EN: to within {0} cells -->
   <OLWC_CommandRangeReachRadius>{0}칸 이내로</OLWC_CommandRangeReachRadius>
 
+  <!-- Psychic sensitivity (Source/1.6/Settings/PsychicSetting.cs): one row for each piece of the set, labeled by the piece -->
+  <!-- EN: Psychic sensitivity -->
+  <OLWC_SectionPsychic>정신 감응력</OLWC_SectionPsychic>
+  <!-- EN: Each piece of the overlord warcasket can change the psychic sensitivity of the pilot wearing it. Below zero a piece will dull the pilot to psychic effects, and above zero it will make them more sensitive. A pilot needs some psychic sensitivity to install a mechlink. -->
+  <OLWC_SectionPsychicDesc>대군주 워캐스킷의 각 부위는 착용한 조종사의 정신 감응력을 변화시킬 수 있습니다. 설정값이 0보다 낮으면 조종사가 정신적 영향에 둔감해지고, 0보다 높으면 더 민감해집니다. 메크링크를 설치하려면 정신 감응력이 어느 정도 있어야 합니다.</OLWC_SectionPsychicDesc>
+  <!-- EN: Torso -->
+  <OLWC_PsychicArmor>몸통</OLWC_PsychicArmor>
+  <!-- EN: How much the torso of the overlord warcasket will raise or lower its pilot's psychic sensitivity. -->
+  <OLWC_PsychicArmorDesc>대군주 워캐스킷의 몸통이 조종사의 정신 감응력을 높이거나 낮추는 정도입니다.</OLWC_PsychicArmorDesc>
+  <!-- EN: Shoulders -->
+  <OLWC_PsychicShoulders>어깨</OLWC_PsychicShoulders>
+  <!-- EN: How much the overlord warcasket shoulders will raise or lower the pilot's psychic sensitivity. -->
+  <OLWC_PsychicShouldersDesc>대군주 워캐스킷 어깨가 조종사의 정신 감응력을 높이거나 낮추는 정도입니다.</OLWC_PsychicShouldersDesc>
+  <!-- EN: Helmet -->
+  <OLWC_PsychicHelmet>헬멧</OLWC_PsychicHelmet>
+  <!-- EN: How much the overlord warcasket helmet will raise or lower the pilot's psychic sensitivity. -->
+  <OLWC_PsychicHelmetDesc>대군주 워캐스킷 헬멧이 조종사의 정신 감응력을 높이거나 낮추는 정도입니다.</OLWC_PsychicHelmetDesc>
+  <!-- {0} is the three rows' sum as a signed percentage, such as "-50%" or "+60%", and {1} the psychic sensitivity a baseliner ends up with in the full set, such as "50%". The second key follows the first, after a space, when {1} is 0%. The third is for a sum of zero -->
+  <!-- EN: The full set changes its pilot's psychic sensitivity by {0}, leaving a baseliner at {1}. -->
+  <OLWC_PsychicSummary>세트를 모두 착용하면 조종사의 정신 감응력이 {0}만큼 변합니다. 일반인의 최종 수치는 {1}입니다.</OLWC_PsychicSummary>
+  <!-- EN: A pilot at 0% cannot install a mechlink. -->
+  <OLWC_PsychicSummaryDeaf>정신 감응력이 0%인 조종사는 메크링크를 설치할 수 없습니다.</OLWC_PsychicSummaryDeaf>
+  <!-- EN: The full set does not change its pilot's psychic sensitivity. -->
+  <OLWC_PsychicSummaryNone>세트를 모두 착용해도 조종사의 정신 감응력은 변하지 않습니다.</OLWC_PsychicSummaryNone>
+
   <!-- Cerebrex node art, shown with Odyssey only (Source/1.6/Settings/CerebrexArtSetting.cs, CerebrexNode.cs; the choice picks a branch of 1.6/Mods/Odyssey/Patches/CerebrexNodeArt.xml). The _<choice> keys end in a CerebrexArt name. -->
   <!-- EN: Cerebrex node -->
   <OLWC_SectionCerebrex>세레브렉스 노드</OLWC_SectionCerebrex>

@@ -84,6 +84,8 @@ is the worked example for this language.
 | mech stun pulse (setting section) / pulse | pulso aturdidor de mecas / pulso | Coined on Core `pulsos PEM` and Biotech `pulso de señal meca`; parallels `resucitador de mecas`. |
 | stun / apocriton / downed | aturdir / apocritón / quedar incapacitado | Core `Stun.label` aturdido, Biotech `Mech_Apocriton.label`, Core `MechControllerDowned`. |
 | range (resurrect mech setting) | Alcance | Siblings' settings rows (`l10n/languages/Spanish.md` Range note); `Requiere línea de visión` from Core `Apparel_PsychicShockLance`. |
+| install a mechlink | implantarse un mecaenlace | Biotech `Mechlink.comps.CompUsableImplant.useLabel` (Implantar {0_label} para convertirse en mecanitor) |
+| psychic sensitivity / baseliner (the settings' psychic section) | Sensibilidad psíquica / humano básico | Core `PsychicSensitivity.label`; Biotech `GenesAndXenotypes.helpText` |
 
 ## Pending native review
 

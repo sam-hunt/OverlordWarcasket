@@ -96,6 +96,8 @@ is the worked example for this language.
 | pulse radius | パルスの半径 | Core Keyed `radius` 半径. |
 | Triggered when (dropdown) | 発動タイミング, choices 〜したとき | Coined; the choices read as label: value. |
 | range (resurrect mech) | 射程 | Core Keyed `Range`, as Medic's `MDWC_Range`. |
+| install a mechlink | メカリンクをインストールする | Biotech `Mechlink.comps.CompUsableImplant.useLabel` ({0_label}をインストールして メカニターになる) |
+| psychic sensitivity / baseliner (the settings' psychic section) | 精神感応性 / ベースライナー | Core `PsychicSensitivity.label`; Biotech `Baseliner.label` |
 
 ## Pending native review
 

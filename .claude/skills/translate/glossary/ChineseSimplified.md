@@ -82,6 +82,8 @@ is the worked example for this language.
 | pulse radius | 脉冲半径 | Core Keyed `radius` 半径, as `AbilityEffectRadius` 效果半径. |
 | Triggered when (dropdown) | 触发条件 | Coined; its values 驾驶员死亡 / 驾驶员倒地 read as completions. |
 | range (resurrect mech setting) / line of sight required | 射程 / 目标必须可视 | Core Keyed `Range`, `AbilityRequiresLOS`, the vanilla ability-range terms. |
+| install a mechlink | 植入机控中枢 | Biotech `Mechlink.comps.CompUsableImplant.useLabel` (植入{0_label}成为机械师) |
+| psychic sensitivity / baseliner (the settings' psychic section) | 心灵敏感度 / 智人种 | Core `PsychicSensitivity.label`; Biotech `Baseliner.label` |
 
 ## Pending native review
 

@@ -98,6 +98,8 @@ is the worked example for this language.
 | downed | à terre (`le pilote se retrouve à terre`) | Core Keyed `DownedLower`, `ColonistsNeedRescueDesc`. |
 | falls (pilot dies or is downed) | tombe | **Coined**, kept as vague as the English on purpose. |
 | line of sight is required | Une ligne de vue est requise. | Core Keyed `AbilityRequiresLOS` (`Ligne de vue requise`). |
+| install a mechlink | installer un mécalien | Biotech `Mechlink.comps.CompUsableImplant.useLabel` (Installer {0_label} pour devenir méchanitor) |
+| psychic sensitivity / baseliner (the settings' psychic section) | Sensibilité psychique / humain de base | Core `PsychicSensitivity.label`; Biotech `GenesAndXenotypes.helpText` |
 
 ## Pending native review
 

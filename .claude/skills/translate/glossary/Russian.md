@@ -80,6 +80,8 @@ is the worked example for this language.
 | stun (verb) | оглушать | Core `Stun.label` = `оглушение` |
 | downed | обездвижен | Core Keyed `DownedLower` |
 | (the pilot) falls, death or downed | выходит из строя | Coined to cover both triggers; `падёт` would read as death only |
+| install a mechlink | установить мехлинк | Biotech `Mechlink.comps.CompUsableImplant.useLabel` (Установить {0_label} и стать механитором) |
+| psychic sensitivity / baseliner (the settings' psychic section) | Психочувствительность / первозданный человек | Core `PsychicSensitivity.label`; Biotech `GenesAndXenotypes.helpText` |
 
 ## Pending native review
 

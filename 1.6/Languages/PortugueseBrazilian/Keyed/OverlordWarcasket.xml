@@ -233,6 +233,31 @@
   <!-- EN: to within {0} cells -->
   <OLWC_CommandRangeReachRadius>até {0} células de distância</OLWC_CommandRangeReachRadius>
 
+  <!-- Psychic sensitivity (Source/1.6/Settings/PsychicSetting.cs): one row for each piece of the set, labeled by the piece -->
+  <!-- EN: Psychic sensitivity -->
+  <OLWC_SectionPsychic>Sensibilidade psíquica</OLWC_SectionPsychic>
+  <!-- EN: Each piece of the overlord warcasket can change the psychic sensitivity of the pilot wearing it. Below zero a piece will dull the pilot to psychic effects, and above zero it will make them more sensitive. A pilot needs some psychic sensitivity to install a mechlink. -->
+  <OLWC_SectionPsychicDesc>Cada peça da carcaça de guerra suserano pode alterar a sensibilidade psíquica do piloto que a usa. Abaixo de zero, a peça deixará o piloto menos sensível a efeitos psíquicos. Acima de zero, ela o deixará mais sensível. Um piloto precisa de alguma sensibilidade psíquica para instalar uma meca-conexão.</OLWC_SectionPsychicDesc>
+  <!-- EN: Torso -->
+  <OLWC_PsychicArmor>Tronco</OLWC_PsychicArmor>
+  <!-- EN: How much the torso of the overlord warcasket will raise or lower its pilot's psychic sensitivity. -->
+  <OLWC_PsychicArmorDesc>Quanto o tronco da carcaça de guerra suserano aumentará ou reduzirá a sensibilidade psíquica do piloto.</OLWC_PsychicArmorDesc>
+  <!-- EN: Shoulders -->
+  <OLWC_PsychicShoulders>Ombreiras</OLWC_PsychicShoulders>
+  <!-- EN: How much the overlord warcasket shoulders will raise or lower the pilot's psychic sensitivity. -->
+  <OLWC_PsychicShouldersDesc>Quanto as ombreiras de carcaça de guerra suserano aumentarão ou reduzirão a sensibilidade psíquica do piloto.</OLWC_PsychicShouldersDesc>
+  <!-- EN: Helmet -->
+  <OLWC_PsychicHelmet>Capacete</OLWC_PsychicHelmet>
+  <!-- EN: How much the overlord warcasket helmet will raise or lower the pilot's psychic sensitivity. -->
+  <OLWC_PsychicHelmetDesc>Quanto o capacete de carcaça de guerra suserano aumentará ou reduzirá a sensibilidade psíquica do piloto.</OLWC_PsychicHelmetDesc>
+  <!-- {0} is the three rows' sum as a signed percentage, such as "-50%" or "+60%", and {1} the psychic sensitivity a baseliner ends up with in the full set, such as "50%". The second key follows the first, after a space, when {1} is 0%. The third is for a sum of zero -->
+  <!-- EN: The full set changes its pilot's psychic sensitivity by {0}, leaving a baseliner at {1}. -->
+  <OLWC_PsychicSummary>O conjunto completo altera a sensibilidade psíquica do piloto em {0}. Um humano padrão fica com {1}.</OLWC_PsychicSummary>
+  <!-- EN: A pilot at 0% cannot install a mechlink. -->
+  <OLWC_PsychicSummaryDeaf>Um piloto com 0% não pode instalar uma meca-conexão.</OLWC_PsychicSummaryDeaf>
+  <!-- EN: The full set does not change its pilot's psychic sensitivity. -->
+  <OLWC_PsychicSummaryNone>O conjunto completo não altera a sensibilidade psíquica do piloto.</OLWC_PsychicSummaryNone>
+
   <!-- Cerebrex node art, shown with Odyssey only (Source/1.6/Settings/CerebrexArtSetting.cs, CerebrexNode.cs; the choice picks a branch of 1.6/Mods/Odyssey/Patches/CerebrexNodeArt.xml). The _<choice> keys end in a CerebrexArt name. -->
   <!-- EN: Cerebrex node -->
   <OLWC_SectionCerebrex>Nó de cerebrex</OLWC_SectionCerebrex>

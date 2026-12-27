@@ -87,6 +87,8 @@ is the worked example for this language.
 | stun | betäuben | Biotech Keyed `MechStunPulseWarning`, Core `Stun.label` Betäubung. |
 | downed (event) | zu Boden gehen (state: am Boden liegen) | Core Keyed `DownedLower` "liegt am Boden". The "Triggered when" dropdown is "Ausgelöst, wenn" with verb-final choices "Der Pilot stirbt" / "Der Pilot zu Boden geht". |
 | pulse radius | Impulsradius | Core Keyed `radius` Radius. |
+| install a mechlink | sich einen Mechlink implantieren | Biotech `Mechlink.comps.CompUsableImplant.useLabel` (Implantiere {0_label}, um Mechanitor zu werden) |
+| psychic sensitivity / baseliner (the settings' psychic section) | Mentale Sensibilität / normaler Mensch | Core `PsychicSensitivity.label`; Biotech `GenesAndXenotypes.helpText`; the label `Normal` does not stand alone in a sentence |
 
 ## Pending native review
 

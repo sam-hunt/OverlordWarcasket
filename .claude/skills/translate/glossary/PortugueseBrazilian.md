@@ -81,6 +81,8 @@ is the worked example for this language.
 | mech stun pulse / stun | pulso de atordoamento mecanoide / atordoar | Biotech Keyed `MechStunPulseWarning` "Pulso de atordoamento mecanoide ao morrer", Core `Stun.label` "atordoamento" |
 | downed (the pilot is downed) | fica incapacitado | Core `DownedRefugee.label` "refugiado incapacitado", Keyed `CantRomanceTargetDowned`. "If the pilot falls" (death or downing) stays the verb `cair` |
 | range (ability) / line of sight | alcance / linha de visão | Core Keyed `Range`, `AbilityRequiresLOS` |
+| install a mechlink | instalar uma meca-conexão | Biotech `Mechlink.comps.CompUsableImplant.useLabel` (Instalar {0_label} para se tornar um mecanizador) |
+| psychic sensitivity / baseliner (the settings' psychic section) | Sensibilidade psíquica / humano padrão | Core `PsychicSensitivity.label`; Biotech `GenesAndXenotypes.helpText` |
 
 ## Pending native review
 

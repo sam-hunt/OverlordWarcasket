@@ -89,6 +89,8 @@ is the worked example for this language.
 | mech stun pulse / pulse / stun | 메카노이드 기절 파동 / 파동 / 기절시키다 | Biotech Keyed `MechStunPulseWarning` = `사망 시 메카노이드 기절 파동 방출`; Core DamageDef `Stun.label` = `기절`. |
 | (the pilot) falls / is downed / dies | 쓰러지다 / 쓰러지다 / 사망하다 | Core `Downed.label` = 쓰러짐; `사망 시` from `MechStunPulseWarning`. "Falls" in prose covers both, as 쓰러지면 does. |
 | Triggered when (dropdown) | 발동 조건, values `조종사가 사망할 때` / `조종사가 쓰러질 때` | Coined; the values read as completions of the label. |
+| install a mechlink | 메크링크를 설치하다 | Biotech `Mechlink.comps.CompUsableImplant.useLabel` ({0_label}(을)를 설치해 메카나이터 되기) |
+| psychic sensitivity / baseliner (the settings' psychic section) | 정신 감응력 / 일반인 | Core `PsychicSensitivity.label`; Biotech `Baseliner.label` |
 
 ## Pending native review
 
