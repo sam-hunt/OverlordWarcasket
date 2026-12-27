@@ -18,9 +18,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-27
+
 ### Added
 
 - Mod settings for how much each piece of the set lowers or raises the pilot's psychic sensitivity
+
+### Changed
+
+- Mod settings tooltips no longer repeat the default value where the setting already marks it
+
+### Fixed
+
+- If another mod or a game update breaks one of this mod's patches, the rest of the mod now keeps working
 
 ## [1.2.0] - 2026-11-21
 
@@ -66,7 +76,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Vanilla Gravship Expanded and Save Our Ship 2 support
 - Machine-assisted translations for nine languages
 
-[Unreleased]: https://github.com/sam-hunt/OverlordWarcasket/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/sam-hunt/OverlordWarcasket/compare/v1.3.0...HEAD
+[1.3.0]: https://github.com/sam-hunt/OverlordWarcasket/releases/tag/v1.3.0
 [1.2.0]: https://github.com/sam-hunt/OverlordWarcasket/releases/tag/v1.2.0
 [1.1.0]: https://github.com/sam-hunt/OverlordWarcasket/releases/tag/v1.1.0
 [1.0.0]: https://github.com/sam-hunt/OverlordWarcasket/releases/tag/v1.0.0
